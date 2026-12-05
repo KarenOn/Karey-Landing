@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karey Vet | Gestiona tu veterinaria de forma más simple</title>
+  <meta name="description" content="Ten citas, pacientes, historiales, cobros e inventario siempre a mano para atender mejor a tus pacientes.">
+  <meta name="theme-color" content="#2D3A66">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:title" content="Karey Vet | Gestiona tu veterinaria de forma más simple">
+  <meta property="og:description" content="Ten citas, pacientes, historiales, cobros e inventario siempre a mano para atender mejor a tus pacientes.">
+  <meta property="og:image" content="assets/images/Diseno_sin_titulo_1_-removebg-preview.png">
+  <link rel="icon" type="image/png" href="assets/images/Diseno_sin_titulo_1_-removebg-preview.png">
+  <link rel="manifest" href="public/manifest.json">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="antialiased bg-white text-gray-800 selection:bg-teal-100 selection:text-teal-900" data-theme="light">
+
+  <nav class="fixed top-0 left-0 right-0 z-50 animate-on-scroll" style="animation: animationIn 0.8s ease-out 0.1s both;">
+    <div class="flex justify-center px-4 pt-6">
+      <div class="bg-white/90 backdrop-blur-xl border border-gray-200 rounded-sm shadow-lg w-full max-w-6xl px-6 py-4 flex items-center justify-between">
+        <a href="#inicio" class="flex items-center gap-3" aria-label="Ir al inicio de Karey Vet">
+          <img src="assets/images/Diseno_sin_titulo_1_-removebg-preview.png" alt="Karey Vet Logo" class="h-10 w-auto object-contain">
+          <span class="font-display text-2xl font-semibold text-navy tracking-tight">Karey Vet</span>
+        </a>
+
+        <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#producto" class="text-gray-600 hover:text-teal transition-colors">Producto</a>
+          <a href="#features" class="text-gray-600 hover:text-teal transition-colors">Funciones</a>
+          <a href="#use-cases" class="text-gray-600 hover:text-teal transition-colors">Casos de uso</a>
+          <a href="#pricing" class="text-gray-600 hover:text-teal transition-colors">Precios</a>
+          <a href="#faq" class="text-gray-600 hover:text-teal transition-colors">FAQ</a>
+          <a href="#contact" data-demo-cta target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-teal to-navy text-white px-6 py-2 rounded-sm hover:opacity-90 transition-opacity">Solicitar demo</a>
+          <div class="nav-switches" aria-label="Controles de interfaz">
+            <div class="ui-switch" role="group" aria-label="Idioma">
+              <button type="button" class="ui-switch-btn active" data-set-lang="es">ES</button>
+              <button type="button" class="ui-switch-btn" data-set-lang="en">EN</button>
+            </div>
+            <div class="ui-switch theme-switch" role="group" aria-label="Tema">
+              <button type="button" class="ui-switch-btn active" data-set-theme="light" aria-label="Modo claro">
+                <svg class="ui-switch-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3V5.25M12 18.75V21M5.636 5.636L7.227 7.227M16.773 16.773L18.364 18.364M3 12H5.25M18.75 12H21M5.636 18.364L7.227 16.773M16.773 7.227L18.364 5.636M15.75 12A3.75 3.75 0 1112 8.25 3.75 3.75 0 0115.75 12z"/>
+                </svg>
+              </button>
+              <button type="button" class="ui-switch-btn" data-set-theme="dark" aria-label="Modo oscuro">
+                <svg class="ui-switch-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12.79A9 9 0 1111.21 3c0 .19-.01.37-.01.56A7.5 7.5 0 0018.44 12c.19 0 .37-.01.56-.01z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-700" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" class="fixed inset-0 bg-white z-40 transform translate-y-full transition-transform duration-500" aria-hidden="true">
+    <div class="mobile-menu-panel flex flex-col items-center h-full gap-8">
+      <a href="#producto" class="text-3xl font-display text-navy hover:text-teal transition-colors">Producto</a>
+      <a href="#features" class="text-3xl font-display text-navy hover:text-teal transition-colors">Funciones</a>
+      <a href="#use-cases" class="text-3xl font-display text-navy hover:text-teal transition-colors">Casos de uso</a>
+      <a href="#pricing" class="text-3xl font-display text-navy hover:text-teal transition-colors">Precios</a>
+      <a href="#faq" class="text-3xl font-display text-navy hover:text-teal transition-colors">FAQ</a>
+      <div class="mobile-switches" aria-label="Controles de interfaz">
+        <div class="ui-switch" role="group" aria-label="Idioma">
+          <button type="button" class="ui-switch-btn active" data-set-lang="es">ES</button>
+          <button type="button" class="ui-switch-btn" data-set-lang="en">EN</button>
+        </div>
+        <div class="ui-switch theme-switch" role="group" aria-label="Tema">
+          <button type="button" class="ui-switch-btn active" data-set-theme="light" aria-label="Modo claro">
+            <svg class="ui-switch-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3V5.25M12 18.75V21M5.636 5.636L7.227 7.227M16.773 16.773L18.364 18.364M3 12H5.25M18.75 12H21M5.636 18.364L7.227 16.773M16.773 7.227L18.364 5.636M15.75 12A3.75 3.75 0 1112 8.25 3.75 3.75 0 0115.75 12z"/>
+            </svg>
+          </button>
+          <button type="button" class="ui-switch-btn" data-set-theme="dark" aria-label="Modo oscuro">
+            <svg class="ui-switch-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12.79A9 9 0 1111.21 3c0 .19-.01.37-.01.56A7.5 7.5 0 0018.44 12c.19 0 .37-.01.56-.01z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <a href="#contact" data-demo-cta target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-teal to-navy text-white px-8 py-3 rounded-sm text-lg">Solicitar demo</a>
+    </div>
+  </div>
+
+  <section id="inicio" class="relative pt-32 pb-20 px-4 overflow-hidden">
+    <div class="absolute inset-0 flex items-center justify-center opacity-15 pointer-events-none">
+      <img src="assets/images/Diseno_sin_titulo_1_-removebg-preview.png" alt="" class="w-full h-full max-w-6xl object-contain">
+    </div>
+
+    <div class="absolute inset-0 bg-gradient-to-br from-teal/10 via-navy/5 to-teal/10"></div>
+    <div class="absolute inset-0 bg-gradient-to-tl from-navy/10 via-transparent to-teal/10 animate-pulse"></div>
+    <div class="absolute top-20 left-10 w-96 h-96 bg-gradient-to-br from-teal/20 to-navy/20 rounded-full blur-3xl animate-pulse"></div>
+    <div class="absolute bottom-20 right-10 w-96 h-96 bg-gradient-to-tl from-navy/20 to-teal/20 rounded-full blur-3xl animate-pulse" style="animation-delay: 2s;"></div>
+
+    <div class="max-w-6xl mx-auto relative z-10">
+      <div class="flex justify-center mb-8 animate-on-scroll" style="animation: animationIn 0.8s ease-out 0.3s both;">
+        <div class="inline-flex items-center gap-2 border border-teal/30 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full shadow-lg">
+          <div class="w-2 h-2 bg-teal rounded-full animate-pulse"></div>
+          <span class="text-xs font-medium text-teal uppercase tracking-wider">Gestión veterinaria en un solo lugar</span>
+        </div>
+      </div>
+
+      <div class="text-center mb-12 animate-on-scroll" style="animation: animationIn 0.8s ease-out 0.5s both;">
+        <h1 id="hero-title" class="font-display text-5xl md:text-7xl font-bold text-navy leading-tight mb-6">
+          <!-- Todo lo que pasa en tu veterinaria, -->
+          Gestiona tu veterinaria <br>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal to-navy">de forma más simple</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-gray-700 max-w-3xl mx-auto leading-relaxed">
+          Ten tus citas, pacientes, historiales, cobros e inventario siempre a mano. Menos tiempo buscando información y más tiempo para atender a tus pacientes.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16 animate-on-scroll" style="animation: animationIn 0.8s ease-out 0.7s both;">
+        <a href="#contact" data-demo-cta target="_blank" rel="noopener noreferrer" class="bg-gradient-to-r from-teal to-navy text-white px-8 py-4 rounded-sm font-semibold text-lg hover:opacity-90 transition-all hover:shadow-2xl hover:scale-105 text-center">
+          Solicitar demo
+        </a>
+        <a href="#demo" class="border-2 border-navy bg-white/80 backdrop-blur-sm text-navy px-8 py-4 rounded-sm font-semibold text-lg hover:bg-navy hover:text-white transition-all hover:shadow-xl text-center">
+          Ver cómo funciona
+        </a>
+      </div>
+
+      <div class="relative animate-on-scroll" style="animation: animationIn 0.8s ease-out 0.9s both;">
+        <div class="relative max-w-5xl mx-auto">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="group relative bg-white/80 backdrop-blur-sm border border-gray-200 rounded-sm p-6 aspect-[4/3] hover:border-teal transition-all hover:shadow-xl hover:scale-105">
+              <div class="absolute inset-0 rounded-sm bg-gradient-to-br from-teal/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div class="relative preview-card-content">
+                <div class="inline-flex items-center gap-2 bg-teal/10 text-teal px-3 py-1 text-xs font-semibold">Disponible</div>
+                <svg class="w-16 h-16 text-teal mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+                <span class="text-sm font-semibold text-navy">Karey Vet Web</span>
+                <span class="text-xs text-gray-500">Todo lo que necesitas para gestionar tu clínica desde un solo lugar.</span>
+              </div>
+            </div>
+
+            <div class="group relative bg-white/80 backdrop-blur-sm border border-gray-200 rounded-sm p-6 aspect-[4/3] hover:border-navy transition-all hover:shadow-xl hover:scale-105">
+              <div class="absolute inset-0 rounded-sm bg-gradient-to-br from-navy/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div class="relative preview-card-content">
+                <div class="inline-flex items-center gap-2 bg-gray-100 text-gray-600 px-3 py-1 text-xs font-semibold">Próximamente</div>
+                <svg class="w-16 h-16 text-navy mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                </svg>
+                <span class="text-sm font-semibold text-navy">App para Staff</span>
+                <span class="text-xs text-gray-500">Karey también irá contigo. Tu equipo podrá consultar información importante desde el móvil.</span>
+              </div>
+            </div>
+
+            <div class="group relative bg-white/80 backdrop-blur-sm border border-gray-200 rounded-sm p-6 aspect-[4/3] hover:border-teal transition-all hover:shadow-xl hover:scale-105">
+              <div class="absolute inset-0 rounded-sm bg-gradient-to-br from-teal/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+              <div class="relative preview-card-content">
+                <div class="inline-flex items-center gap-2 bg-gray-100 text-gray-600 px-3 py-1 text-xs font-semibold">Próximamente</div>
+                <svg class="w-16 h-16 text-teal mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                </svg>
+                <span class="text-sm font-semibold text-navy">App para Clientes</span>
+                <span class="text-xs text-gray-500">Un espacio para que los dueños puedan seguir más de cerca el cuidado de sus mascotas.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="absolute -top-10 left-20 w-32 h-32 bg-gradient-to-br from-teal/10 to-navy/10 rounded-full blur-2xl animate-pulse"></div>
+          <div class="absolute -bottom-10 right-20 w-40 h-40 bg-gradient-to-tl from-navy/10 to-teal/10 rounded-full blur-2xl animate-pulse" style="animation-delay: 1s;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-y border-gray-200 bg-gray-50 py-4 overflow-hidden" aria-label="Capacidades principales">
+    <div class="flex animate-marquee">
+      <div class="flex items-center gap-12 whitespace-nowrap px-6">
+        <span class="text-sm font-medium text-gray-600">Agenda y citas</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Hoy, panel del día</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Pacientes e historial</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Facturación y caja</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Inventario</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Equipo y permisos</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Agenda y citas</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Hoy, panel del día</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Pacientes e historial</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Facturación y caja</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Inventario</span>
+        <span class="text-gray-400">+</span>
+        <span class="text-sm font-medium text-gray-600">Equipo y permisos</span>
+        <span class="text-gray-400">+</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="producto" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Conoce Karey por dentro</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Todo lo que pasa en tu clínica, conectado</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Desde que agendas una cita hasta que el cliente pasa por caja, Karey mantiene la información organizada para que tu equipo sepa qué pasó, qué falta y qué sigue.
+        </p>
+      </div>
+
+      <div class="product-walkthrough" data-product-walkthrough>
+        <div class="walkthrough-steps" aria-label="Módulos de Karey Vet">
+        <article id="walkthrough-today" class="walkthrough-step is-active" data-module="today">
+          <button class="walkthrough-nav-item" type="button" data-module-target="today" aria-controls="product-stage" aria-current="true">
+            <span class="walkthrough-index">01</span><span class="walkthrough-title">Hoy</span>
+            <span class="walkthrough-indicator" aria-hidden="true"></span>
+          </button>
+          <div class="walkthrough-step-copy"><p>Empieza el día sabiendo qué te espera. Mira las próximas citas, quién está esperando, quién está siendo atendido y qué queda pendiente.</p></div>
+        </article>
+
+        <article id="walkthrough-agenda" class="walkthrough-step" data-module="agenda">
+          <button class="walkthrough-nav-item" type="button" data-module-target="agenda" aria-controls="product-stage" aria-current="false">
+            <span class="walkthrough-index">02</span><span class="walkthrough-title">Agenda</span>
+            <span class="walkthrough-indicator" aria-hidden="true"></span>
+          </button>
+          <div class="walkthrough-step-copy"><p>Organiza citas, horarios y confirmaciones sin depender de mensajes, llamadas o agendas separadas.</p></div>
+        </article>
+
+        <article id="walkthrough-pacientes" class="walkthrough-step" data-module="pacientes">
+          <button class="walkthrough-nav-item" type="button" data-module-target="pacientes" aria-controls="product-stage" aria-current="false">
+            <span class="walkthrough-index">03</span><span class="walkthrough-title">Pacientes</span>
+            <span class="walkthrough-indicator" aria-hidden="true"></span>
+          </button>
+          <div class="walkthrough-step-copy"><p>Encuentra rápidamente el historial de cada mascota: visitas, vacunas, notas y documentos cuando los necesites.</p></div>
+        </article>
+
+        <article id="walkthrough-facturacion" class="walkthrough-step" data-module="facturacion">
+          <button class="walkthrough-nav-item" type="button" data-module-target="facturacion" aria-controls="product-stage" aria-current="false">
+            <span class="walkthrough-index">04</span><span class="walkthrough-title">Facturación</span>
+            <span class="walkthrough-indicator" aria-hidden="true"></span>
+          </button>
+          <div class="walkthrough-step-copy"><p>Pasa de la consulta al cobro con los servicios y productos utilizados, aplica descuentos e impuestos, registra el pago y entrega la factura impresa o en PDF.</p></div>
+        </article>
+
+        <article id="walkthrough-inventario" class="walkthrough-step" data-module="inventario">
+          <button class="walkthrough-nav-item" type="button" data-module-target="inventario" aria-controls="product-stage" aria-current="false">
+            <span class="walkthrough-index">05</span><span class="walkthrough-title">Inventario</span>
+            <span class="walkthrough-indicator" aria-hidden="true"></span>
+          </button>
+          <div class="walkthrough-step-copy"><p>Mantén tus productos organizados, conoce qué tienes disponible y recibe alertas cuando algo esté por agotarse.</p></div>
+        </article>
+
+        <article id="walkthrough-dashboard" class="walkthrough-step" data-module="dashboard">
+          <button class="walkthrough-nav-item" type="button" data-module-target="dashboard" aria-controls="product-stage" aria-current="false">
+            <span class="walkthrough-index">06</span><span class="walkthrough-title">Dashboard</span>
+            <span class="walkthrough-indicator" aria-hidden="true"></span>
+          </button>
+          <div class="walkthrough-step-copy"><p>Mira rápidamente las citas, próximas vacunas, productos con pocas existencias y otros pendientes importantes de tu clínica.</p></div>
+        </article>
+        </div>
+
+        <div id="product-stage" class="product-stage" aria-live="polite">
+          <div class="product-browser-shell">
+            <div class="product-browser-bar"><span></span><span></span><span></span><small>Karey Vet Web</small></div>
+            <div class="product-screen-stack">
+              <div class="product-screen is-active" data-screen="today">
+                <img src="assets/images/today.png" alt="Today" width="100%">
+                <div class="product-screen-caption"><span class="font-display text-2xl font-semibold text-navy">Hoy</span><span>01 / 06</span></div>
+              </div>
+
+              <div class="product-screen" data-screen="agenda">
+                <img src="assets/images/agenda.png" alt="Agenda" width="100%">
+                <div class="product-screen-caption"><span class="font-display text-2xl font-semibold text-navy">Agenda</span><span>02 / 06</span></div>
+              </div>
+
+              <div class="product-screen" data-screen="pacientes">
+                <img src="assets/images/pacientes.png" alt="Pacientes" width="100%">
+                <div class="product-screen-caption"><span class="font-display text-2xl font-semibold text-navy">Pacientes</span><span>03 / 06</span></div>
+              </div>
+
+              <div class="product-screen" data-screen="facturacion">
+                <img src="assets/images/facturacion.png" alt="Facturación" width="100%">
+                <div class="product-screen-caption"><span class="font-display text-2xl font-semibold text-navy">Facturación</span><span>04 / 06</span></div>
+              </div>
+
+              <div class="product-screen" data-screen="inventario">
+                <img src="assets/images/inventario.png" alt="Inventario" width="100%">
+                <div class="product-screen-caption"><span class="font-display text-2xl font-semibold text-navy">Inventario</span><span>05 / 06</span></div>
+              </div>
+
+              <div class="product-screen" data-screen="dashboard">
+              <img src="assets/images/dashboard.png" alt="Dashboard" width="100%">
+                <div class="product-screen-caption"><span class="font-display text-2xl font-semibold text-navy">Dashboard</span><span>06 / 06</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">El problema</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Administrar una veterinaria no debería depender de cinco lugares diferentes</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          WhatsApp para las citas. Otro lugar para los historiales. Una hoja para el inventario. Y al final del día, información que hay que volver a buscar o completar.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <div class="w-10 h-10 bg-teal/10 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10m-11 10h12a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-navy text-lg mb-2">Citas por todas partes</h3>
+          <p class="text-sm text-gray-600">Cambios, confirmaciones y nuevas citas pueden terminar repartidos entre WhatsApp, llamadas, agendas físicas y la memoria del equipo.</p>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <div class="w-10 h-10 bg-navy/10 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-navy text-lg mb-2">Información difícil de encontrar</h3>
+          <p class="text-sm text-gray-600">Cuando llega un paciente, necesitas saber rápidamente cuándo fue su última visita, qué vacunas tiene y qué ocurrió anteriormente.</p>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <div class="w-10 h-10 bg-teal/10 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M9 3v18m6-18v18"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-navy text-lg mb-2">¿Quién sigue?</h3>
+          <p class="text-sm text-gray-600">Cuando hay varios pacientes puede ser difícil saber quién llegó, quién está esperando, quién está siendo atendido y quién debe pasar a caja.</p>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <div class="w-10 h-10 bg-navy/10 rounded-full flex items-center justify-center mb-4">
+            <svg class="w-5 h-5 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="font-semibold text-navy text-lg mb-2">De la consulta al cobro</h3>
+          <p class="text-sm text-gray-600">Al terminar una consulta, todavía puede quedar trabajo por hacer: recordar qué servicios se realizaron, qué productos se utilizaron, cuánto cobrar y qué salió del inventario.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="solution-section py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">La solución</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Todo conectado para que tu equipo trabaje con más facilidad</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Con Karey, la información acompaña al paciente desde que agenda su cita hasta que termina su visita.
+        </p>
+      </div>
+
+      <div class="flow-rail animate-on-scroll">
+        <div class="flow-node">Agenda</div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-node">Recepción</div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-node">Consulta</div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-node">Historial</div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-node">Factura</div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-node">Pago</div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-node">Seguimiento</div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6" style="margin-top: 2rem;">
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Todo en un mismo lugar</h3>
+          <p class="text-gray-600 leading-relaxed">Citas, mascotas, historiales, cobros e inventario están juntos para que tu equipo no tenga que estar buscando información en diferentes lugares.</p>
+        </article>
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Todos saben qué está pasando</h3>
+          <p class="text-gray-600 leading-relaxed">Mira quién acaba de llegar, quién está esperando, quién está siendo atendido y quién está listo para pasar a caja.</p>
+        </article>
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">No pierdas de vista a tus pacientes</h3>
+          <p class="text-gray-600 leading-relaxed">Mantén organizadas sus visitas, vacunas y próximos seguimientos para saber cuándo volver a contactar a sus dueños.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo" class="py-20 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Un paciente en Karey</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Así sería una visita usando Karey Vet</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Desde que el dueño agenda la cita hasta que su mascota termina la consulta, la información permanece organizada en cada paso.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="demo-step-number">1</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Agenda</h3>
+          <p class="text-gray-600 leading-relaxed">Registra la cita, el horario y el tipo de atención. Así tu equipo sabe desde el inicio qué pacientes espera durante el día.</p>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="demo-step-number">2</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Llega el paciente</h3>
+          <p class="text-gray-600 leading-relaxed">Cuando llega, aparece en Hoy y el equipo puede saber fácilmente si está en recepción, esperando o listo para ser atendido. También puedes registrar pacientes que lleguen sin cita.</p>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="demo-step-number">3</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Atención</h3>
+          <p class="text-gray-600 leading-relaxed">El veterinario abre el perfil de la mascota, consulta sus visitas anteriores, vacunas y documentos, y registra lo ocurrido durante la consulta.</p>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="demo-step-number">4</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Facturación</h3>
+          <p class="text-gray-600 leading-relaxed">Los servicios y productos utilizados quedan listos para cobrar. Puedes aplicar descuentos e impuestos, registrar el pago y entregar la factura impresa o en PDF.</p>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="demo-step-number">5</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Seguimiento</h3>
+          <p class="text-gray-600 leading-relaxed">La visita queda guardada en el historial de la mascota para que, cuando vuelva, tu equipo sepa exactamente qué ocurrió anteriormente.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Todo lo que incluye</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Todo lo que necesitas para gestionar tu clínica</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Desde recepción hasta administración, Karey ayuda a tu equipo a mantener el trabajo del día organizado.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Agenda y citas</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li>Calendario y vista lista</li>
+            <li>Asignación y conflictos</li>
+            <li>Confirmación y recordatorios</li>
+          </ul>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Hoy</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+             <li>Todas las citas y pacientes del día</li>
+            <li>Pacientes con cita y sin cita</li>
+             <li>Seguimiento desde que llegan hasta que pasan a caja</li>
+          </ul>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Clientes y pacientes</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li>Dueños y mascotas</li>
+            <li>Visitas e historial</li>
+            <li>Vacunas y documentos médicos</li>
+          </ul>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Facturación y caja</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li>Servicios y productos</li>
+            <li>Descuentos, impuestos y pagos</li>
+            <li>Impresión y PDF</li>
+          </ul>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Inventario</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+             <li>Productos y costos</li>
+             <li>Existencias y cantidades mínimas</li>
+            <li>Movimientos y alertas</li>
+          </ul>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Equipo y permisos</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li>Empleados e invitaciones</li>
+            <li>Roles y permisos</li>
+             <li>Control de acceso de cada miembro</li>
+          </ul>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Clínica</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+             <li>Logo, contacto y dirección</li>
+            <li>Horarios y datos fiscales</li>
+             <li>Datos bancarios e información para facturas</li>
+          </ul>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-semibold text-navy text-lg mb-3">Recordatorios</h3>
+          <ul class="space-y-3 text-sm text-gray-600">
+            <li>Seguimiento de citas</li>
+             <li>Próximas vacunas</li>
+             <li>Información organizada para contactar nuevamente a tus clientes</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Para todo tu equipo</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Cada persona encuentra lo que necesita</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Karey no está pensado solamente para el veterinario. Recepción, administración y caja también tienen un espacio pensado para su trabajo.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Dueño o administrador</h3>
+          <p class="text-gray-600 leading-relaxed">Mira qué está pasando en tu clínica y mantén organizados el equipo, los productos, las citas y los cobros.</p>
+        </article>
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Recepción</h3>
+          <p class="text-gray-600 leading-relaxed">Gestiona citas, registra la llegada de pacientes y consulta rápidamente la información de clientes y mascotas.</p>
+        </article>
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Veterinario</h3>
+          <p class="text-gray-600 leading-relaxed">Accede al historial de cada mascota, revisa sus vacunas y visitas anteriores y registra la información de la consulta.</p>
+        </article>
+        <article class="bg-white border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Caja y personal</h3>
+          <p class="text-gray-600 leading-relaxed">Recibe los servicios y productos de la consulta, registra el pago y mantén el inventario actualizado.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="use-cases" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Casos de uso</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Karey te ayuda desde la primera cita hasta el último cobro</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Empieza el día sabiendo qué te espera</h3>
+          <p class="text-gray-600 leading-relaxed">Revisa las citas y pacientes del día para que tu equipo pueda prepararse antes de comenzar.</p>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Encuentra rápidamente lo que necesitas</h3>
+          <p class="text-gray-600 leading-relaxed">Cuando llega una mascota, su historial, visitas, vacunas y documentos están a pocos clics.</p>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">¿Llegó alguien sin cita? No hay problema</h3>
+          <p class="text-gray-600 leading-relaxed">Registra al paciente y añádelo al día sin perder el orden de quienes ya estaban esperando.</p>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">De la consulta directo a caja</h3>
+          <p class="text-gray-600 leading-relaxed">Los servicios y productos utilizados quedan listos para cobrar sin tener que volver a anotarlos o buscarlos.</p>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Evita descubrir demasiado tarde que algo se acabó</h3>
+          <p class="text-gray-600 leading-relaxed">Consulta las existencias y recibe alertas cuando un producto llegue a la cantidad mínima que hayas definido.</p>
+        </article>
+
+        <article class="bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal hover:shadow-lg transition-all animate-on-scroll">
+          <h3 class="font-display text-2xl font-semibold text-navy mb-3">Cada persona con el acceso que necesita</h3>
+          <p class="text-gray-600 leading-relaxed">Añade a tu equipo y decide qué puede ver y hacer cada miembro dentro de Karey.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 px-4 bg-gray-50">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Cómo funciona</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Pon tu clínica en marcha con Karey</h2>
+      </div>
+
+      <div class="space-y-12">
+        <div class="flex flex-col md:flex-row gap-6 items-start animate-on-scroll">
+          <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-teal to-navy rounded-full flex items-center justify-center text-white font-display text-2xl font-bold">1</div>
+          <div class="flex-1">
+            <h3 class="font-display text-2xl font-semibold text-navy mb-3">Configura tu clínica</h3>
+            <p class="text-gray-600 leading-relaxed">Añade tus horarios, servicios, productos, información de facturación y miembros del equipo.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-6 items-start animate-on-scroll">
+          <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-teal to-navy rounded-full flex items-center justify-center text-white font-display text-2xl font-bold">2</div>
+          <div class="flex-1">
+            <h3 class="font-display text-2xl font-semibold text-navy mb-3">Organiza tu información</h3>
+            <p class="text-gray-600 leading-relaxed">Registra tus clientes, mascotas, citas e historiales para tener todo disponible desde un mismo lugar.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-6 items-start animate-on-scroll">
+          <div class="flex-shrink-0 w-16 h-16 bg-gradient-to-br from-teal to-navy rounded-full flex items-center justify-center text-white font-display text-2xl font-bold">3</div>
+          <div class="flex-1">
+            <h3 class="font-display text-2xl font-semibold text-navy mb-3">Empieza a trabajar</h3>
+            <p class="text-gray-600 leading-relaxed">Gestiona el día desde Karey: recibe pacientes, registra consultas, cobra y mantén la información lista para la próxima visita.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="platforms" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Plataformas</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Karey está creciendo junto a las veterinarias</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Hoy puedes gestionar tu clínica desde Karey Vet Web. Y esto es solo el comienzo: estamos trabajando en nuevas formas de acercar Karey tanto a tu equipo como a los dueños de las mascotas.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch w-full">
+        <article class="bg-white border border-gray-200 rounded-sm p-8 hover:border-teal hover:shadow-xl transition-all animate-on-scroll flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 bg-teal/10 rounded-full flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-teal/10 text-teal px-3 py-1 rounded-full text-xs font-semibold mb-4">Disponible</div>
+            <h3 class="font-display text-2xl font-semibold text-navy mb-4">Karey Vet Web</h3>
+            <p class="text-gray-600 mb-6 leading-relaxed">Gestiona tu clínica desde cualquier navegador, ya sea desde recepción, consulta o administración.</p>
+          </div>
+          <ul class="space-y-3 text-sm text-gray-700">
+            <li>Vista del día y dashboard</li>
+            <li>Agenda, pacientes e historial clínico</li>
+            <li>Facturación, inventario, equipo y permisos</li>
+          </ul>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-8 hover:border-teal hover:shadow-xl transition-all animate-on-scroll flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 bg-navy/10 rounded-full flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold mb-4">Próximamente</div>
+            <h3 class="font-display text-2xl font-semibold text-navy mb-4">App para Staff</h3>
+            <p class="text-gray-600 mb-6 leading-relaxed">Karey también estará disponible desde el móvil para facilitar el trabajo diario de veterinarios y otros miembros del equipo.</p>
+          </div>
+          <ul class="space-y-3 text-sm text-gray-700">
+            <li>Acceso desde el móvil</li>
+            <li>Información importante siempre a mano</li>
+            <li>Pensada para el trabajo diario de tu equipo</li>
+          </ul>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-8 hover:border-teal hover:shadow-xl transition-all animate-on-scroll flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 bg-teal/10 rounded-full flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+              </svg>
+            </div>
+            <div class="inline-flex items-center gap-2 bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold mb-4">Próximamente</div>
+            <h3 class="font-display text-2xl font-semibold text-navy mb-4">App para Clientes</h3>
+            <p class="text-gray-600 mb-6 leading-relaxed">Un espacio pensado para acercar aún más a los dueños de mascotas con tu clínica.</p>
+          </div>
+          <ul class="space-y-3 text-sm text-gray-700">
+            <li>Información de sus mascotas</li>
+            <li>Seguimiento de su cuidado</li>
+            <li>Una forma más sencilla de mantenerse conectado con la clínica</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- <div class="grid grid-cols-1 md:grid-cols-5 gap-6 items-stretch">
+        <article class="bg-white border border-gray-200 rounded-sm p-8 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="w-12 h-12 bg-teal/10 rounded-full flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <div class="inline-flex items-center gap-2 bg-teal/10 text-teal px-3 py-1 rounded-full text-xs font-semibold mb-4">Disponible</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-4">Karey Vet Web</h3>
+            <p class="text-gray-600 mb-6 leading-relaxed">Gestiona tu clínica desde cualquier navegador, ya sea desde recepción, consulta o administración.</p>
+          <ul class="space-y-3 text-sm text-gray-700">
+            <li>Vista del día y dashboard</li>
+            <li>Agenda, pacientes e historial clínico</li>
+            <li>Facturación, inventario, equipo y permisos</li>
+          </ul>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-8 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="w-12 h-12 bg-navy/10 rounded-full flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <div class="inline-flex items-center gap-2 bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold mb-4">Próximamente</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-4">App para Staff</h3>
+            <p class="text-gray-600 mb-6 leading-relaxed">Karey también estará disponible desde el móvil para facilitar el trabajo diario de veterinarios y otros miembros del equipo.</p>
+          <ul class="space-y-3 text-sm text-gray-700">
+            <li>Acceso desde el móvil</li>
+            <li>Información importante siempre a mano</li>
+            <li>Pensada para el trabajo diario de tu equipo</li>
+          </ul>
+        </article>
+
+        <article class="bg-white border border-gray-200 rounded-sm p-8 hover:border-teal hover:shadow-xl transition-all animate-on-scroll">
+          <div class="w-12 h-12 bg-teal/10 rounded-full flex items-center justify-center mb-6">
+            <svg class="w-6 h-6 text-teal" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+            </svg>
+          </div>
+          <div class="inline-flex items-center gap-2 bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-semibold mb-4">Próximamente</div>
+          <h3 class="font-display text-2xl font-semibold text-navy mb-4">App para Clientes</h3>
+            <p class="text-gray-600 mb-6 leading-relaxed">Un espacio pensado para acercar aún más a los dueños de mascotas con tu clínica.</p>
+          <ul class="space-y-3 text-sm text-gray-700">
+            <li>Información de sus mascotas</li>
+            <li>Seguimiento de su cuidado</li>
+            <li>Una forma más sencilla de mantenerse conectado con la clínica</li>
+          </ul>
+        </article>
+      </div> -->
+    </div>
+  </section>
+
+  <section id="pricing" class="py-20 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Precios</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Empieza con Karey por RD$2,500 al mes</h2>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+          Durante nuestra etapa de lanzamiento tendrás acceso a las herramientas disponibles de Karey Vet para organizar y gestionar tu clínica desde un solo lugar.
+        </p>
+
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch w-full">
+  <article class="w-full bg-gradient-to-br from-teal to-navy text-white rounded-sm p-8 shadow-xl relative animate-on-scroll flex flex-col justify-between">
+    <div>
+      <span class="inline-block bg-white text-navy px-3 py-1 rounded-sm text-xs font-bold tracking-wider mb-4">PRECIO DE LANZAMIENTO</span>
+      <h3 class="font-display text-3xl font-semibold mb-2">Karey Vet</h3>
+      <div class="mb-6">
+        <span class="text-5xl font-bold">RD$2,500</span>
+        <span class="text-white/80"> / mes</span>
+      </div>
+      <p class="text-white/80 text-sm mb-5">Suscripción mensual.</p>
+      <h4 class="font-display text-xl font-semibold mb-3">Empieza a organizar tu clínica con Karey.</h4>
+      <p class="text-white/80 text-sm mb-6">Accede a las herramientas disponibles de Karey Vet para organizar y gestionar tu clínica desde un solo lugar.</p>
+      <ul class="space-y-3 mb-8 text-">
+        <li>Clientes y pacientes</li>
+        <li>Historial clínico</li>
+        <li>Agenda y citas</li>
+        <li>Pacientes del día</li>
+        <li>Facturación</li>
+        <li>Inventario</li>
+        <li>Servicios</li>
+        <li>Gestión del equipo</li>
+        <li>Herramientas para organizar el trabajo diario</li>
+      </ul>
+    </div>
+    <div>
+      <a href="#contact" data-demo-cta data-whatsapp-message="Hola &#x1F44B; Estuve viendo Karey Vet y me gustaría solicitar una demo para conocer cómo puede ayudarme a organizar mi clínica veterinaria." target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-white text-navy py-3 rounded-sm font-semibold hover:bg-gray-100 transition-colors">Solicitar demo</a>
+      <p class="text-white/70 text-xs mt-4 text-center">Precio especial disponible durante nuestra etapa de lanzamiento.</p>
+    </div>
+  </article>
+
+  <article class="w-full bg-white border border-gray-200 rounded-sm p-8 hover:border-teal hover:shadow-xl transition-all animate-on-scroll flex flex-col justify-between">
+    <div>
+      <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-4 block">PARA CLÍNICAS CON OTRAS NECESIDADES</span>
+      <h3 class="font-display text-2xl font-semibold text-navy mb-3">¿Tu clínica necesita algo diferente?</h3>
+      <p class="text-gray-600 text-sm mb-6">Cada veterinaria trabaja de una manera distinta. Si tienes varias sucursales, un equipo más grande o alguna necesidad particular, cuéntanos cómo funciona tu clínica y conversemos.</p>
+      <ul class="space-y-3 mb-8 text-sm text-gray-700">
+        <li>Varias sucursales</li>
+        <li>Equipos más grandes</li>
+        <li>Configuraciones especiales</li>
+        <li>Otras necesidades de tu clínica</li>
+      </ul>
+    </div>
+    <a href="#contact" data-demo-cta data-whatsapp-message="Hola &#x1F44B; Estuve viendo Karey Vet y quisiera conversar sobre las necesidades de nuestra clínica. Tenemos necesidades un poco más específicas y me gustaría conocer qué opciones podrían ofrecernos." target="_blank" rel="noopener noreferrer" class="block w-full text-center border-2 border-navy text-navy py-3 rounded-sm font-semibold hover:bg-navy hover:text-white transition-colors">Cuéntanos sobre tu clínica</a>
+  </article>
+</div>
+    </div>
+  </section>
+
+  <section id="faq" class="py-20 px-4 bg-white">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12 animate-on-scroll">
+        <span class="text-sm font-semibold text-teal uppercase tracking-wider mb-2 block">Preguntas frecuentes</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold text-navy mb-4">Preguntas frecuentes</h2>
+      </div>
+
+      <div class="space-y-4">
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Tengo que instalar Karey en cada computadora?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            No. Karey Vet funciona desde el navegador, por lo que puedes acceder desde diferentes computadoras sin tener que instalar programas en cada una.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Puedo darle acceso a varios empleados?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            Sí. Puedes añadir miembros de tu equipo y decidir qué puede ver y hacer cada persona mediante roles y permisos.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Qué pasa si llega un paciente sin cita?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            Puedes registrarlo y añadirlo directamente al día para que tu equipo pueda seguir su atención igual que con los pacientes que tenían una cita programada.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Puedo guardar el historial y las vacunas de cada mascota?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            Sí. Cada mascota puede tener sus visitas, historial clínico, vacunas, notas y documentos organizados dentro de su perfil.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Karey Vet incluye facturación?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            Sí. Puedes crear facturas con los servicios y productos utilizados, aplicar descuentos e impuestos, registrar pagos y generar la factura para impresión o PDF.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Puedo controlar mi inventario?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            Sí. Puedes registrar tus productos, controlar las existencias y sus movimientos y definir cantidades mínimas para saber cuándo necesitas reponer algo.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Cómo funcionan los recordatorios?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            Karey mantiene organizadas las citas y próximas vacunas para ayudarte a saber qué pacientes necesitan seguimiento y reducir el trabajo manual.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Las aplicaciones para el equipo y los clientes ya están disponibles?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            Todavía no. Actualmente puedes utilizar Karey Vet Web. Las aplicaciones móviles para el equipo y los clientes están en desarrollo.
+          </div>
+        </details>
+
+        <details class="group bg-gray-50 border border-gray-200 rounded-sm p-6 hover:border-teal transition-colors animate-on-scroll">
+          <summary class="flex items-center justify-between cursor-pointer text-navy font-semibold text-lg">
+            ¿Puedo ver Karey antes de contratarlo?
+            <svg class="w-5 h-5 text-gray-500 group-open:rotate-45 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+            </svg>
+          </summary>
+          <div class="mt-4 text-gray-600 leading-relaxed">
+            ¡Claro! Puedes solicitar una demostración para conocer el sistema, ver cómo funciona con situaciones reales de una veterinaria y hacernos todas las preguntas que tengas.
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 px-4 bg-gradient-to-br from-teal to-navy text-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <span class="text-sm font-semibold uppercase tracking-wider mb-2 block animate-on-scroll">Solicitar demo</span>
+        <h2 class="font-display text-4xl md:text-6xl font-bold mb-6 animate-on-scroll">
+          Conoce Karey funcionando con una veterinaria real
+        </h2>
+        <p class="text-xl md:text-2xl mb-8 opacity-90 animate-on-scroll">
+          Solicita una demostración y mira cómo puedes gestionar citas, pacientes, consultas, cobros e inventario desde un mismo lugar.
+        </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 animate-on-scroll">
+        <div class="bg-white/10 border border-white/10 rounded-sm p-6">
+          <h3 class="font-display text-2xl font-semibold mb-2">Conoce el sistema</h3>
+          <p class="text-white/80 text-sm">Te mostraremos las principales herramientas de Karey y cómo se utilizan durante un día normal en una veterinaria.</p>
+        </div>
+        <div class="bg-white/10 border border-white/10 rounded-sm p-6">
+          <h3 class="font-display text-2xl font-semibold mb-2">Mira cómo puede ayudar a tu equipo</h3>
+          <p class="text-white/80 text-sm">Desde recepción hasta caja, podrás ver cómo cada miembro puede utilizar Karey en su trabajo diario.</p>
+        </div>
+        <div class="bg-white/10 border border-white/10 rounded-sm p-6">
+          <h3 class="font-display text-2xl font-semibold mb-2">Cuéntanos cómo trabaja tu clínica</h3>
+          <p class="text-white/80 text-sm">Queremos conocer cómo manejas actualmente tu veterinaria y qué necesitas para hacer tu trabajo más sencillo.</p>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center animate-on-scroll" style="margin-top: 2rem;">
+        <a href="#demo" class="bg-white text-navy px-8 py-4 rounded-sm font-semibold text-lg hover:bg-gray-100 transition-colors">
+          Ver cómo funciona
+        </a>
+        <a href="#pricing" class="border-2 border-white text-white px-8 py-4 rounded-sm font-semibold text-lg hover:bg-white hover:text-navy transition-colors">
+          Ver precios
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-navy text-white py-12 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-8">
+        <div class="flex items-center gap-3">
+          <img src="assets/images/Diseno_sin_titulo_1_-removebg-preview.png" alt="Karey Vet" class="h-10 w-auto object-contain">
+          <span class="font-display text-2xl font-semibold">Karey Vet</span>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-sm">
+          <a href="#producto" class="hover:text-teal transition-colors">Producto</a>
+          <a href="#features" class="hover:text-teal transition-colors">Funciones</a>
+          <a href="#use-cases" class="hover:text-teal transition-colors">Casos de uso</a>
+          <a href="#pricing" class="hover:text-teal transition-colors">Precios</a>
+          <a href="#faq" class="hover:text-teal transition-colors">FAQ</a>
+        </div>
+      </div>
+
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-white/60">
+        <p>© 2026 Karey Vet. Todos los derechos reservados.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-white transition-colors">Privacidad</a>
+          <a href="#" class="hover:text-white transition-colors">Términos</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = '18299851507';
+    const DEMO_MESSAGE = 'Hola \u{1F44B} Vi Karey Vet y me gustaría conocer mejor el sistema y solicitar una demo para mi clínica veterinaria. ¿Podrían darme más información?';
+    const buildWhatsAppUrl = (message) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+    document.querySelectorAll('[data-demo-cta]').forEach((cta) => {
+      cta.href = buildWhatsAppUrl(cta.dataset.whatsappMessage || DEMO_MESSAGE);
+    });
+
+    const storageKeys = {
+      language: 'kareyVetLanguage',
+      theme: 'kareyVetTheme',
+    };
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const homeLink = document.querySelector('nav a[aria-label]');
+    const languageButtons = document.querySelectorAll('[data-set-lang]');
+    const themeButtons = document.querySelectorAll('[data-set-theme]');
+    const interfaceControlGroups = document.querySelectorAll('.nav-switches, .mobile-switches');
+    const languageGroups = document.querySelectorAll('.ui-switch:not(.theme-switch)');
+    const themeGroups = document.querySelectorAll('.ui-switch.theme-switch');
+    const heroTitle = document.getElementById('hero-title');
+    const metaThemeColor = document.querySelector('meta[name="theme-color"]');
+    const metaDescription = document.querySelector('meta[name="description"]');
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    const ogDescription = document.querySelector('meta[property="og:description"]');
+
+    const normalizeText = (value) => value.replace(/\s+/g, ' ').trim();
+    const preserveWhitespace = (original, replacement) => {
+      const leading = original.match(/^\s*/)?.[0] ?? '';
+      const trailing = original.match(/\s*$/)?.[0] ?? '';
+      return `${leading}${replacement}${trailing}`;
+    };
+
+    const uiCopy = {
+      es: {
+        title: 'Karey Vet | Gestiona tu veterinaria de forma más simple',
+        description: 'Ten citas, pacientes, historiales, cobros e inventario siempre a mano para atender mejor a tus pacientes.',
+        ogTitle: 'Karey Vet | Gestiona tu veterinaria de forma más simple',
+        ogDescription: 'Ten citas, pacientes, historiales, cobros e inventario siempre a mano para atender mejor a tus pacientes.',
+        homeLabel: 'Ir al inicio de Karey Vet',
+        interfaceControls: 'Controles de interfaz',
+        languageGroup: 'Idioma',
+        themeGroup: 'Tema',
+        openMenu: 'Abrir menú',
+        closeMenu: 'Cerrar menú',
+        lightTheme: 'Modo claro',
+        darkTheme: 'Modo oscuro',
+      },
+      en: {
+        title: 'Karey Vet | Veterinary software that connects scheduling, patients, and billing',
+        description: 'Veterinary management software to organize appointments, patients, clinical records, billing, inventory, and team operations from one web platform.',
+        ogTitle: 'Karey Vet | Connected veterinary management',
+        ogDescription: 'Centralize scheduling, patients, clinical records, billing, and inventory in one platform for veterinary clinics.',
+        homeLabel: 'Go to Karey Vet home',
+        interfaceControls: 'Interface controls',
+        languageGroup: 'Language',
+        themeGroup: 'Theme',
+        openMenu: 'Open menu',
+        closeMenu: 'Close menu',
+        lightTheme: 'Light mode',
+        darkTheme: 'Dark mode',
+      },
+    };
+
+    const specialHtml = {
+      heroTitle: {
+        element: heroTitle,
+        es: heroTitle.innerHTML,
+        en: 'Manage your veterinary clinic <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-teal to-navy">more simply</span>',
+      },
+    };
+
+    const textTranslationsEn = {
+      'Producto': 'Product',
+      'Funciones': 'Features',
+      'Casos de uso': 'Use cases',
+      'Precios': 'Pricing',
+      'Solicitar demo': 'Request a demo',
+      'Gestión veterinaria en un solo lugar': 'Veterinary management in one place',
+      'Organiza citas, pacientes, historial clínico, facturación, inventario y equipo desde una sola plataforma para gestionar tu clínica con más orden.': 'Organize appointments, patients, clinical records, billing, inventory, and team operations from one platform built to keep your clinic running smoothly.',
+      'Ver cómo funciona': 'See how it works',
+      'Disponible': 'Available',
+      'Gestiona la operación completa de tu clínica.': 'Manage your clinic’s full operation.',
+      'Próximamente': 'Coming soon',
+      'App para Staff': 'Staff App',
+      'Una experiencia móvil para veterinarios y personal de la clínica.': 'A mobile experience for veterinarians and clinic staff.',
+      'App para Clientes': 'Client App',
+      'Un espacio para que los dueños sigan más de cerca el cuidado de sus mascotas.': 'A space for pet owners to stay closer to their pets’ care.',
+      'Agenda y citas': 'Appointments and scheduling',
+      'Hoy, panel del día': 'Today, daily overview',
+      'Pacientes e historial': 'Patients and records',
+      'Facturación y caja': 'Billing and checkout',
+      'Inventario': 'Inventory',
+      'Equipo y permisos': 'Team and permissions',
+      'Prueba visual del producto': 'Product preview',
+      'La operación se entiende mejor cuando se ve conectada': 'The workflow makes more sense when everything is connected',
+      'Desde la agenda hasta la facturación, cada módulo comparte el contexto necesario para que el equipo continúe el trabajo sin empezar de cero.': 'From scheduling to billing, each module shares the context your team needs to keep moving without starting from scratch.',
+      'Hoy': 'Today',
+      'Turnos activos': 'Live schedule',
+      'Próximas citas': 'Upcoming appointments',
+      'En espera': 'Waiting',
+      'En atención': 'In consultation',
+      'Confirmada': 'Confirmed',
+      'Atención': 'In consultation',
+      'El panel Hoy te ayuda a ver próximas citas, pacientes en espera, atenciones activas y pendientes del día desde un solo lugar.': 'The Today panel helps you see upcoming appointments, waiting patients, active consultations, and daily tasks from one place.',
+      'Agenda': 'Schedule',
+      'Confirmación': 'Confirmation',
+      'Pendiente': 'Pending',
+      'Recepción': 'Check-in',
+      'Organiza horarios, tipo de cita, confirmación y flujo del día sin depender de mensajes sueltos o agendas paralelas.': 'Organize timeslots, appointment type, confirmations, and your daily flow without relying on scattered messages or parallel calendars.',
+      'Paciente': 'Patient',
+      'Pacientes': 'Patients',
+      'Historial': 'Record',
+      'Vacuna próxima': 'Upcoming vaccine',
+      'Última visita': 'Last visit',
+      'Vacuna': 'Vaccine',
+      'Nota': 'Note',
+      'Refuerzo anual': 'Annual booster',
+      'Seguimiento digestivo': 'Digestive follow-up',
+      'Accede a mascota, visitas, vacunas, notas y adjuntos sin reconstruir el contexto en mitad de la consulta.': 'Access the pet profile, visits, vaccines, notes, and attachments without rebuilding context in the middle of a consultation.',
+      'Facturación': 'Billing',
+      'Lleva servicios y productos al cobro con subtotal, impuestos, pagos, impresión y PDF sin salir del flujo de atención.': 'Move services and products into checkout with subtotals, taxes, payments, printing, and PDF output without leaving the care flow.',
+      'Consulta general': 'General consultation',
+      'Vacuna séxtuple': 'Six-way vaccine',
+      'Subtotal': 'Subtotal',
+      'Impuestos': 'Taxes',
+      'Total': 'Total',
+      'Stock bajo': 'Low stock',
+      'Mínimos, movimientos y alertas para no enterarse tarde de lo que falta.': 'Minimums, movements, and alerts so you know what is missing before it becomes urgent.',
+      'Controla catálogo, SKU, costos, stock mínimo y movimientos para anticiparte a faltantes reales.': 'Manage catalog, SKU, costs, minimum stock, and movements to stay ahead of real shortages.',
+      'Resumen': 'Overview',
+      'Citas': 'Appointments',
+      'Vacunas próximas': 'Upcoming vaccines',
+      'Un panorama rápido para revisar agenda, operación, inventario y seguimiento desde el mismo tablero.': 'A quick view of schedule, operations, inventory, and follow-up from the same dashboard.',
+      'Consulta rápidamente citas, vacunas próximas, alertas de inventario y otros puntos que necesitan atención durante el día.': 'Quickly review appointments, upcoming vaccines, inventory alerts, and other items that need attention during the day.',
+      'El problema': 'The problem',
+      'Administrar una veterinaria no debería depender de cinco lugares diferentes': 'Running a veterinary clinic should not depend on five different places',
+      'Cuando las citas están en un chat, el historial en otro sistema, los pagos se reconstruyen al final y el inventario se lleva aparte, la clínica pierde tiempo y contexto.': 'When appointments live in chats, records sit in another system, payments are rebuilt at the end, and inventory is managed elsewhere, the clinic loses time and context.',
+      'Agenda fragmentada': 'Fragmented scheduling',
+      'Citas, cambios y confirmaciones quedan repartidos entre WhatsApp, llamadas, agendas físicas y memoria del equipo.': 'Appointments, changes, and confirmations end up spread across WhatsApp, calls, paper agendas, and the team’s memory.',
+      'Pacientes sin contexto inmediato': 'Patients without immediate context',
+      'Última visita, vacunas, notas y documentos no siempre aparecen cuando el equipo más los necesita.': 'Last visit, vaccines, notes, and documents do not always show up when the team needs them most.',
+      'Operación difícil de coordinar': 'Operations that are hard to coordinate',
+      'Recepción, espera, atención, completados y paso a caja no siempre se ven con claridad durante el día.': 'Check-in, waiting, consultations, completed visits, and checkout are not always easy to follow throughout the day.',
+      'Cobros e inventario desconectados': 'Billing and inventory disconnected',
+      'Al terminar la consulta todavía toca reconstruir servicios, productos, pagos y faltantes de forma manual.': 'At the end of a consultation, services, products, payments, and missing items still have to be rebuilt manually.',
+      'La solución': 'The solution',
+      'Una plataforma para conectar toda la operación': 'One platform to connect your full operation',
+      'La fuerza de Karey Vet no está en módulos aislados. Está en cómo agenda, recepción, atención, historial, cobro y seguimiento se alimentan entre sí.': 'Karey Vet is strongest when scheduling, check-in, consultations, records, billing, and follow-up all feed into each other.',
+      'Recepción': 'Check-in',
+      'Consulta': 'Consultation',
+      'Factura': 'Invoice',
+      'Pago': 'Payment',
+      'Seguimiento': 'Follow-up',
+      'Menos herramientas separadas': 'Fewer disconnected tools',
+      'Agenda, perfiles, cobros e inventario viven en el mismo sistema para que el equipo no salte entre procesos inconexos.': 'Scheduling, profiles, billing, and inventory live in the same system so your team does not bounce between disconnected processes.',
+      'Más coordinación diaria': 'More day-to-day coordination',
+      'Hoy y los estados de atención ayudan a entender quién llega, quién espera, quién terminó y quién debe pasar a caja.': 'Today and visit statuses help everyone understand who is arriving, who is waiting, who is done, and who needs to move to checkout.',
+      'Seguimiento mejor preparado': 'Better prepared follow-up',
+      'Visitas, vacunas y recordatorios quedan organizados para el próximo paso, sin depender por completo de memoria manual.': 'Visits, vaccines, and reminders stay organized for the next step without depending entirely on memory.',
+      'Demostración del flujo': 'Workflow demo',
+      'Así se mueve un paciente por Karey Vet': 'How a patient moves through Karey Vet',
+      'Desde que se agenda una cita hasta el seguimiento posterior, Karey Vet mantiene la información conectada durante cada etapa de la atención.': 'From scheduling an appointment to post-visit follow-up, Karey Vet keeps information connected through every stage of care.',
+      'Se registra la cita con horario, tipo de atención y estado de confirmación para que el día empiece ordenado.': 'The appointment is recorded with time, visit type, and confirmation status so the day starts organized.',
+      'Llega el paciente': 'The patient arrives',
+      'La cita aparece en Hoy para que el equipo vea con claridad pacientes en recepción, en espera y pacientes sin cita.': 'The appointment appears in Today so the team can clearly see check-ins, waiting patients, and walk-in visits.',
+      'Veterinarios y personal acceden al paciente, registran la visita y consultan historial, vacunas y archivos clínicos.': 'Veterinarians and staff access the patient, record the visit, and review history, vaccines, and clinical files.',
+      'Servicios y productos pasan al proceso de cobro con descuentos, impuestos, pagos e impresión o PDF cuando corresponde.': 'Services and products move into billing with discounts, taxes, payments, and printing or PDF output when needed.',
+      'El historial queda organizado para próximas visitas, vacunas y seguimientos, manteniendo el contexto de cada paciente.': 'The record stays organized for future visits, vaccines, and follow-up while preserving each patient’s context.',
+      'Capacidades': 'Capabilities',
+      'Todo lo que necesitas para gestionar tu clínica': 'Everything you need to manage your clinic',
+      'Herramientas para acompañar el trabajo de recepción, veterinarios, caja y administración desde una plataforma conectada.': 'Tools that support reception, veterinarians, checkout, and administration from one connected platform.',
+      'Calendario y vista lista': 'Calendar and list view',
+      'Asignación y conflictos': 'Assignment and conflicts',
+      'Confirmación y recordatorios': 'Confirmations and reminders',
+      'Operación de hoy': 'Today’s operations',
+      'Panel Hoy y flujo del día': 'Today panel and daily flow',
+      'Pacientes con cita y sin cita': 'Scheduled and walk-in patients',
+      'Estados de atención y paso a caja': 'Visit statuses and checkout handoff',
+      'Clientes y pacientes': 'Clients and patients',
+      'Dueños y mascotas': 'Owners and pets',
+      'Visitas e historial': 'Visits and records',
+      'Vacunas y adjuntos médicos': 'Vaccines and medical attachments',
+      'Servicios y productos': 'Services and products',
+      'Descuentos, impuestos y pagos': 'Discounts, taxes, and payments',
+      'Impresión y PDF': 'Printing and PDF',
+      'Catálogo, SKU y costos': 'Catalog, SKU, and costs',
+      'Stock y stock mínimo': 'Stock and minimum stock',
+      'Movimientos y alertas': 'Movements and alerts',
+      'Empleados e invitaciones': 'Employees and invitations',
+      'Roles y permisos': 'Roles and permissions',
+      'Activación y desactivación de miembros': 'Member activation and deactivation',
+      'Clínica': 'Clinic',
+      'Logo, contactos y dirección': 'Logo, contacts, and address',
+      'Horarios y datos fiscales': 'Business hours and tax details',
+      'Datos bancarios y notas de factura': 'Banking details and invoice notes',
+      'Recordatorios': 'Reminders',
+      'Seguimiento de citas': 'Appointment follow-up',
+      'Recordatorios relacionados con vacunas': 'Vaccine-related reminders',
+      'Seguimiento de citas y vacunas': 'Appointment and vaccine follow-up',
+      'A quién va dirigido': 'Who it is for',
+      'Diseñado para el equipo que mantiene la clínica en movimiento': 'Built for the team that keeps the clinic moving',
+      'Karey Vet no está pensado solo para el veterinario. Está hecho para coordinar mejor a toda la clínica.': 'Karey Vet is not only for veterinarians. It helps the whole clinic stay in sync.',
+      'Dueño o administrador': 'Owner or manager',
+      'Necesita visibilidad de la operación y control sobre la información de la clínica, el equipo, los productos y los cobros.': 'Needs visibility into operations and control over clinic information, team access, products, and billing.',
+      'Recepción': 'Reception',
+      'Gestiona agenda, llegada de pacientes, clientes, cambios y el flujo del día desde un mismo lugar.': 'Handles scheduling, patient arrivals, clients, changes, and the daily flow from one place.',
+      'Veterinario': 'Veterinarian',
+      'Consulta pacientes, historial, visitas, vacunas, archivos y contexto clínico durante la atención.': 'Reviews patients, records, visits, vaccines, files, and clinical context during care.',
+      'Caja y personal operativo': 'Checkout and operations staff',
+      'Continúa el proceso hacia facturación, productos, pagos e inventario sin reconstruir la consulta a mano.': 'Keeps the process moving toward billing, products, payments, and inventory without rebuilding the visit by hand.',
+      'Así ayuda Karey Vet durante un día de trabajo': 'How Karey Vet helps throughout the workday',
+      'Desde organizar las primeras citas hasta cerrar una factura, Karey Vet mantiene la información conectada durante toda la jornada.': 'From organizing the first appointments to closing an invoice, Karey Vet keeps information connected throughout the day.',
+      'Organizar el inicio del día': 'Organize the start of the day',
+      'Revisa citas, pacientes y pendientes desde Hoy para empezar la jornada con más visibilidad y menos sorpresas operativas.': 'Review appointments, patients, and pending tasks from Today to start the day with more visibility and fewer surprises.',
+      'Atender un paciente con contexto': 'Treat a patient with full context',
+      'Accede rápido a historial, visitas, vacunas y documentos para dedicar menos tiempo a buscar información durante la consulta.': 'Quickly access records, visits, vaccines, and documents so you spend less time searching during consultations.',
+      'Gestionar pacientes sin cita': 'Handle walk-in patients',
+      'Registra un paciente sin cita y sigue su estado dentro del flujo del día para mantener el orden cuando aparece lo imprevisto.': 'Register a walk-in patient and track their status within the day’s flow to stay organized when something unexpected happens.',
+      'Pasar de consulta a caja': 'Move from consultation to checkout',
+      'Lleva servicios y productos al cobro sin volver a armar todo manualmente y reduce el retrabajo al facturar.': 'Move services and products to checkout without rebuilding everything manually and reduce rework at billing time.',
+      'Evitar quedarse sin productos': 'Avoid running out of products',
+      'Usa mínimos, movimientos y alertas para anticiparte y mantener mejor control sobre insumos y productos clave.': 'Use minimums, movements, and alerts to stay ahead and keep better control over supplies and key products.',
+      'Mantener organizado el equipo': 'Keep the team organized',
+      'Invita colaboradores, asigna roles y define permisos. Resultado: cada persona entra con el acceso que necesita.': 'Invite collaborators, assign roles, and define permissions so everyone has the access they need.',
+      'Cómo funciona': 'How it works',
+      'Empieza por la base y centraliza tu operación': 'Start with the essentials and centralize your operation',
+      'Configura tu clínica': 'Set up your clinic',
+      'Añade horarios, servicios, productos, datos fiscales y miembros del equipo para comenzar con una estructura adaptada a tu operación.': 'Add schedules, services, products, tax details, and team members to start with a structure that fits your operation.',
+      'Lleva tu operación a Karey Vet': 'Bring your operation into Karey Vet',
+      'Organiza clientes, mascotas, citas e historial en un mismo lugar para que la información esté siempre a mano.': 'Organize clients, pets, appointments, and records in one place so information is always within reach.',
+      'Opera el día desde un mismo lugar': 'Run the day from one place',
+      'Coordina recepción, atención, facturación y seguimiento manteniendo el contexto de cada paciente durante toda la jornada.': 'Coordinate reception, care, billing, and follow-up while keeping each patient’s context throughout the day.',
+      'Plataformas': 'Platforms',
+      'Karey Vet acompaña a la clínica día a día y sigue creciendo': 'Karey Vet supports your clinic day by day and keeps growing',
+      'Gestiona tu clínica desde Karey Vet Web. Muy pronto, el equipo y los clientes también podrán contar con experiencias móviles pensadas para su día a día.': 'Manage your clinic from Karey Vet Web. Soon, both staff and clients will also have mobile experiences built for their day-to-day needs.',
+      'Gestiona las principales operaciones de tu clínica desde cualquier navegador, ya sea en recepción, consulta o administración.': 'Manage the core operations of your clinic from any browser, whether you are in reception, consultation, or administration.',
+      'Dashboard y operación del día': 'Dashboard and daily operations',
+      'Agenda, pacientes e historial clínico': 'Scheduling, patients, and clinical records',
+      'Facturación, inventario, equipo y permisos': 'Billing, inventory, team, and permissions',
+      'Una experiencia móvil para que veterinarios y personal puedan consultar y gestionar información clave de la clínica desde donde la necesiten.': 'A mobile experience so veterinarians and staff can access and manage key clinic information wherever they need it.',
+      'Acceso para el equipo': 'Access for your team',
+      'Información clave desde el móvil': 'Key information from mobile',
+      'Experiencia adaptada al trabajo diario': 'Built for daily work',
+      'Un espacio para que los dueños puedan mantenerse más conectados con el cuidado y seguimiento de sus mascotas.': 'A space for owners to stay more connected to their pets’ care and follow-up.',
+      'Información y seguimiento del paciente': 'Patient information and follow-up',
+      'Mayor cercanía con la clínica': 'Closer connection with the clinic',
+      'Una experiencia simple para los dueños': 'A simple experience for owners',
+       'Un precio sencillo para empezar.': 'A simple price to get started.',
+       'Comienza con Karey Vet durante nuestra etapa de lanzamiento. Si tu clínica tiene una operación más particular, podemos conversar sobre lo que necesita.': 'Start with Karey Vet during our launch stage. If your clinic has more specific operations, we can talk about what it needs.',
+       'PRECIO DE LANZAMIENTO': 'LAUNCH PRICE',
+       'Accede a las herramientas disponibles en Karey Vet durante nuestra etapa de lanzamiento y gestiona la operación de tu clínica desde un solo lugar.': 'Access the tools available in Karey Vet during our launch stage and manage your clinic’s operations from one place.',
+       'Suscripción mensual.': 'Monthly subscription.',
+       'Empieza a organizar tu clínica con Karey.': 'Start organizing your clinic with Karey.',
+       'Clientes y pacientes': 'Clients and patients',
+       'Historial clínico': 'Clinical records',
+       'Turnos del día': 'Daily schedule',
+       'Gestión del equipo': 'Team management',
+       'Herramientas para la operación diaria de tu clínica': 'Tools for your clinic’s daily operations',
+       'Precio especial disponible durante nuestra etapa de lanzamiento.': 'Special pricing available during our launch stage.',
+       'PARA OPERACIONES CON OTRAS NECESIDADES': 'FOR OPERATIONS WITH DIFFERENT NEEDS',
+       '¿Tu clínica necesita algo más?': 'Does your clinic need something more?',
+       'Si manejas varias sucursales, tienes un equipo más grande o necesitas una configuración particular, cuéntanos cómo trabaja tu clínica.': 'If you manage multiple locations, have a larger team, or need a particular setup, tell us how your clinic operates.',
+       'Varias sucursales': 'Multiple locations',
+       'Equipos más grandes': 'Larger teams',
+       'Configuraciones especiales': 'Special configurations',
+       'Necesidades particulares de operación': 'Specific operational needs',
+       'Cuéntanos sobre tu clínica': 'Tell us about your clinic',
+      'Preguntas frecuentes': 'Frequently asked questions',
+      '¿Karey Vet funciona desde el navegador?': 'Does Karey Vet work in the browser?',
+      'Sí. Karey Vet funciona desde el navegador, para que puedas gestionar la clínica desde distintos equipos sin depender de una instalación compleja.': 'Yes. Karey Vet works in the browser so you can manage the clinic from different devices without depending on a complex installation.',
+      '¿Puedo gestionar varios empleados?': 'Can I manage multiple employees?',
+      'Sí. Karey Vet incluye empleados, invitaciones, roles y permisos para organizar cómo accede cada miembro del equipo.': 'Yes. Karey Vet includes employees, invitations, roles, and permissions so you can organize how each team member gets access.',
+      '¿Puedo manejar citas y pacientes sin cita?': 'Can I manage appointments and walk-in patients?',
+      'Sí. Puedes organizar citas desde calendario o lista y también registrar pacientes sin cita dentro del flujo diario de la clínica.': 'Yes. You can manage appointments from the calendar or list view and also register walk-in patients within the clinic’s daily workflow.',
+      '¿Puedo llevar historial y vacunas?': 'Can I manage records and vaccines?',
+      'Sí. Karey Vet permite trabajar con pacientes, visitas, historial, vacunas y archivos o adjuntos médicos dentro del perfil clínico.': 'Yes. Karey Vet lets you work with patients, visits, records, vaccines, and medical files or attachments within the clinical profile.',
+      '¿Karey Vet incluye facturación?': 'Does Karey Vet include billing?',
+      'Sí. Incluye facturas, POS, servicios, productos, descuentos, impuestos, pagos y salida por impresión o PDF.': 'Yes. It includes invoices, POS, services, products, discounts, taxes, payments, and printed or PDF output.',
+      '¿Puedo controlar inventario?': 'Can I manage inventory?',
+      'Sí. Puedes llevar catálogo de productos, stock, movimientos, mínimos y alertas para mantener mejor control del inventario.': 'Yes. You can manage a product catalog, stock, movements, minimums, and alerts for stronger inventory control.',
+      '¿Cómo funcionan los recordatorios?': 'How do reminders work?',
+      'Karey Vet ayuda a tu clínica a organizar el seguimiento de citas y vacunas, reduciendo la dependencia de controles manuales y manteniendo la información vinculada a cada paciente.': 'Karey Vet helps your clinic organize appointment and vaccine follow-up, reducing reliance on manual checks and keeping information tied to each patient.',
+      '¿Las aplicaciones para Staff y Clientes ya están disponibles?': 'Are the Staff and Client apps already available?',
+      'Todavía no. Las apps para Staff y Clientes se encuentran en desarrollo y estarán disponibles próximamente.': 'Not yet. The Staff and Client apps are in development and will be available soon.',
+      '¿Necesito instalar algo?': 'Do I need to install anything?',
+      'No necesariamente. Karey Vet Web puede usarse desde el navegador y ofrecer una experiencia adaptable sin requerir una app nativa instalada.': 'Not necessarily. Karey Vet Web can be used from the browser and gives you a flexible experience without requiring a native app installation.',
+      '¿Puedo solicitar una demostración?': 'Can I request a demo?',
+      'Sí. Puedes solicitar una demostración para conocer Karey Vet, revisar sus principales funciones y ver cómo puede adaptarse a la operación diaria de tu clínica.': 'Yes. You can request a demo to get to know Karey Vet, review its core features, and see how it can fit your clinic’s day-to-day operation.',
+      'Descubre cómo Karey Vet puede ayudarte a organizar tu clínica': 'See how Karey Vet can help you organize your clinic',
+      'Solicita una demostración y conoce cómo Karey Vet conecta agenda, pacientes, atención, facturación e inventario en una sola plataforma.': 'Request a demo and see how Karey Vet connects scheduling, patients, care, billing, and inventory in one platform.',
+      'Conoce las funciones': 'Explore the features',
+      'Explora las herramientas disponibles para agenda, pacientes, historial, facturación, inventario y equipo.': 'Explore the tools available for scheduling, patients, records, billing, inventory, and team management.',
+      'Así ayuda a tu equipo': 'How it supports your team',
+      'Descubre cómo mejora la coordinación entre recepción, veterinarios, administración y caja durante la jornada.': 'See how it improves coordination between reception, veterinarians, administration, and checkout throughout the day.',
+      'Resuelve tus dudas': 'Get your questions answered',
+      'Revisa los planes disponibles y conversemos sobre las necesidades particulares de tu clínica.': 'Review the available plans and let’s talk about the specific needs of your clinic.',
+      'Revisar planes': 'View plans',
+      '© 2026 Karey Vet. Todos los derechos reservados.': '© 2026 Karey Vet. All rights reserved.',
+      'Privacidad': 'Privacy',
+      'Términos': 'Terms',
+      'Hoy, panel del día': 'Today, daily overview',
+      'Un espacio para que los dueños puedan seguir más de cerca el cuidado de sus mascotas.': 'A space for pet owners to stay closer to their pets’ care.',
+      'Ten tus citas, pacientes, historiales, cobros e inventario siempre a mano. Menos tiempo buscando información y más tiempo para atender a tus pacientes.': 'Keep appointments, patients, records, payments, and inventory at hand. Spend less time searching and more time caring for patients.',
+      'Karey también irá contigo. Tu equipo podrá consultar información importante desde el móvil.': 'Karey will go with you too. Your team will be able to check important information from mobile.',
+      'Conoce Karey por dentro': 'See Karey from the inside',
+      'Para todo tu equipo': 'For your whole team',
+      'Servicios': 'Services',
+      'Todo lo que necesitas para gestionar tu clínica desde un solo lugar.': 'Everything you need to manage your clinic from one place.',
+      'Todo lo que pasa en tu clínica, conectado': 'Everything that happens in your clinic, connected',
+      'Desde que agendas una cita hasta que el cliente pasa por caja, Karey mantiene la información organizada para que tu equipo sepa qué pasó, qué falta y qué sigue.': 'From booking an appointment to checkout, Karey keeps information organized so your team knows what happened, what is missing, and what comes next.',
+      'Empieza el día sabiendo qué te espera. Mira las próximas citas, quién está esperando, quién está siendo atendido y qué queda pendiente.': 'Start the day knowing what is ahead. See upcoming appointments, who is waiting, who is being seen, and what remains pending.',
+      'Organiza citas, horarios y confirmaciones sin depender de mensajes, llamadas o agendas separadas.': 'Organize appointments, schedules, and confirmations without relying on messages, calls, or separate calendars.',
+      'Encuentra rápidamente el historial de cada mascota: visitas, vacunas, notas y documentos cuando los necesites.': 'Quickly find each pet’s history: visits, vaccines, notes, and documents when you need them.',
+      'Pasa de la consulta al cobro con los servicios y productos utilizados, aplica descuentos e impuestos, registra el pago y entrega la factura impresa o en PDF.': 'Move from consultation to checkout with the services and products used, apply discounts and taxes, record payment, and provide the invoice in print or PDF.',
+      'Mantén tus productos organizados, conoce qué tienes disponible y recibe alertas cuando algo esté por agotarse.': 'Keep products organized, know what is available, and get alerts when something is running low.',
+      'Mira rápidamente las citas, próximas vacunas, productos con pocas existencias y otros pendientes importantes de tu clínica.': 'Quickly see appointments, upcoming vaccines, low-stock products, and other important clinic tasks.',
+      'WhatsApp para las citas. Otro lugar para los historiales. Una hoja para el inventario. Y al final del día, información que hay que volver a buscar o completar.': 'WhatsApp for appointments. Another place for records. A spreadsheet for inventory. At the end of the day, information has to be searched for or completed again.',
+      'Citas por todas partes': 'Appointments everywhere',
+      'Cambios, confirmaciones y nuevas citas pueden terminar repartidos entre WhatsApp, llamadas, agendas físicas y la memoria del equipo.': 'Changes, confirmations, and new appointments can end up spread across WhatsApp, calls, paper calendars, and the team’s memory.',
+      'Información difícil de encontrar': 'Information that is hard to find',
+      'Cuando llega un paciente, necesitas saber rápidamente cuándo fue su última visita, qué vacunas tiene y qué ocurrió anteriormente.': 'When a patient arrives, you need to quickly know when their last visit was, which vaccines they have, and what happened before.',
+      '¿Quién sigue?': 'Who is next?',
+      'Cuando hay varios pacientes puede ser difícil saber quién llegó, quién está esperando, quién está siendo atendido y quién debe pasar a caja.': 'When several patients are waiting, it can be hard to know who arrived, who is waiting, who is being seen, and who should go to checkout.',
+      'De la consulta al cobro': 'From consultation to checkout',
+      'Al terminar una consulta, todavía puede quedar trabajo por hacer: recordar qué servicios se realizaron, qué productos se utilizaron, cuánto cobrar y qué salió del inventario.': 'After a consultation, work may remain: remembering which services were provided, which products were used, what to charge, and what left inventory.',
+      'Todo conectado para que tu equipo trabaje con más facilidad': 'Everything connected so your team can work more easily',
+      'Con Karey, la información acompaña al paciente desde que agenda su cita hasta que termina su visita.': 'With Karey, information follows the patient from appointment booking through the end of the visit.',
+      'Todo en un mismo lugar': 'Everything in one place',
+      'Citas, mascotas, historiales, cobros e inventario están juntos para que tu equipo no tenga que estar buscando información en diferentes lugares.': 'Appointments, pets, records, checkout, and inventory stay together so your team does not have to search in different places.',
+      'Todos saben qué está pasando': 'Everyone knows what is happening',
+      'Mira quién acaba de llegar, quién está esperando, quién está siendo atendido y quién está listo para pasar a caja.': 'See who just arrived, who is waiting, who is being seen, and who is ready for checkout.',
+      'No pierdas de vista a tus pacientes': 'Keep track of your patients',
+      'Mantén organizadas sus visitas, vacunas y próximos seguimientos para saber cuándo volver a contactar a sus dueños.': 'Keep visits, vaccines, and upcoming follow-ups organized so you know when to contact owners again.',
+      'Un paciente en Karey': 'A patient in Karey',
+      'Así sería una visita usando Karey Vet': 'This is what a visit with Karey Vet would look like',
+      'Desde que el dueño agenda la cita hasta que su mascota termina la consulta, la información permanece organizada en cada paso.': 'From the owner booking the appointment until the pet finishes the consultation, information stays organized at every step.',
+      'Registra la cita, el horario y el tipo de atención. Así tu equipo sabe desde el inicio qué pacientes espera durante el día.': 'Record the appointment, time, and type of care. Your team knows from the start which patients to expect that day.',
+      'Cuando llega, aparece en Hoy y el equipo puede saber fácilmente si está en recepción, esperando o listo para ser atendido. También puedes registrar pacientes que lleguen sin cita.': 'When the patient arrives, it appears in Today. The team can see if it is at reception, waiting, or ready to be seen. You can also register walk-ins.',
+      'El veterinario abre el perfil de la mascota, consulta sus visitas anteriores, vacunas y documentos, y registra lo ocurrido durante la consulta.': 'The veterinarian opens the pet profile, checks previous visits, vaccines, and documents, and records what happened during the consultation.',
+      'Los servicios y productos utilizados quedan listos para cobrar. Puedes aplicar descuentos e impuestos, registrar el pago y entregar la factura impresa o en PDF.': 'Services and products used are ready for checkout. Apply discounts and taxes, record payment, and provide the invoice in print or PDF.',
+      'La visita queda guardada en el historial de la mascota para que, cuando vuelva, tu equipo sepa exactamente qué ocurrió anteriormente.': 'The visit is saved in the pet’s history so your team knows exactly what happened when the pet returns.',
+      'Todo lo que incluye': 'Everything included',
+      'Desde recepción hasta administración, Karey ayuda a tu equipo a mantener el trabajo del día organizado.': 'From reception to administration, Karey helps your team keep the day organized.',
+      'Hoy': 'Today',
+      'Todas las citas y pacientes del día': 'All appointments and patients for the day',
+      'Seguimiento desde que llegan hasta que pasan a caja': 'Follow-up from arrival through checkout',
+      'Vacunas y documentos médicos': 'Vaccines and medical documents',
+      'Productos y costos': 'Products and costs',
+      'Existencias y cantidades mínimas': 'Stock and minimum quantities',
+      'Control de acceso de cada miembro': 'Access control for each team member',
+      'Logo, contacto y dirección': 'Logo, contact, and address',
+      'Datos bancarios e información para facturas': 'Bank details and invoice information',
+      'Próximas vacunas': 'Upcoming vaccines',
+      'Información organizada para contactar nuevamente a tus clientes': 'Organized information for contacting clients again',
+      'Cada persona encuentra lo que necesita': 'Everyone finds what they need',
+      'Karey no está pensado solamente para el veterinario. Recepción, administración y caja también tienen un espacio pensado para su trabajo.': 'Karey is not only for veterinarians. Reception, administration, and checkout also have a space designed for their work.',
+      'Mira qué está pasando en tu clínica y mantén organizados el equipo, los productos, las citas y los cobros.': 'See what is happening in your clinic and keep the team, products, appointments, and payments organized.',
+      'Gestiona citas, registra la llegada de pacientes y consulta rápidamente la información de clientes y mascotas.': 'Manage appointments, record patient arrivals, and quickly check client and pet information.',
+      'Accede al historial de cada mascota, revisa sus vacunas y visitas anteriores y registra la información de la consulta.': 'Access each pet’s history, review vaccines and previous visits, and record consultation information.',
+      'Caja y personal': 'Checkout and staff',
+      'Recibe los servicios y productos de la consulta, registra el pago y mantén el inventario actualizado.': 'Receive the consultation services and products, record payment, and keep inventory up to date.',
+      'Karey te ayuda desde la primera cita hasta el último cobro': 'Karey helps from the first appointment to the final payment',
+      'Revisa las citas y pacientes del día para que tu equipo pueda prepararse antes de comenzar.': 'Review the day’s appointments and patients so your team can prepare before starting.',
+      'Encuentra rápidamente lo que necesitas': 'Quickly find what you need',
+      'Cuando llega una mascota, su historial, visitas, vacunas y documentos están a pocos clics.': 'When a pet arrives, its history, visits, vaccines, and documents are a few clicks away.',
+      '¿Llegó alguien sin cita? No hay problema': 'Did someone arrive without an appointment? No problem',
+      'Registra al paciente y añádelo al día sin perder el orden de quienes ya estaban esperando.': 'Register the patient and add it to the day without losing track of those already waiting.',
+      'De la consulta directo a caja': 'From consultation straight to checkout',
+      'Los servicios y productos utilizados quedan listos para cobrar sin tener que volver a anotarlos o buscarlos.': 'Services and products used are ready for checkout without writing or searching for them again.',
+      'Evita descubrir demasiado tarde que algo se acabó': 'Avoid finding out too late that something ran out',
+      'Consulta las existencias y recibe alertas cuando un producto llegue a la cantidad mínima que hayas definido.': 'Check stock and get alerts when a product reaches the minimum quantity you set.',
+      'Cada persona con el acceso que necesita': 'Everyone gets the access they need',
+      'Añade a tu equipo y decide qué puede ver y hacer cada miembro dentro de Karey.': 'Add your team and decide what each member can see and do in Karey.',
+      'Pon tu clínica en marcha con Karey': 'Get your clinic started with Karey',
+      'Añade tus horarios, servicios, productos, información de facturación y miembros del equipo.': 'Add your schedules, services, products, billing information, and team members.',
+      'Organiza tu información': 'Organize your information',
+      'Registra tus clientes, mascotas, citas e historiales para tener todo disponible desde un mismo lugar.': 'Record your clients, pets, appointments, and histories so everything is available in one place.',
+      'Empieza a trabajar': 'Start working',
+      'Gestiona el día desde Karey: recibe pacientes, registra consultas, cobra y mantén la información lista para la próxima visita.': 'Manage the day from Karey: receive patients, record consultations, collect payments, and keep information ready for the next visit.',
+      'Karey está creciendo junto a las veterinarias': 'Karey is growing with veterinary clinics',
+      'Hoy puedes gestionar tu clínica desde Karey Vet Web. Y esto es solo el comienzo: estamos trabajando en nuevas formas de acercar Karey tanto a tu equipo como a los dueños de las mascotas.': 'Today you can manage your clinic from Karey Vet Web. This is only the beginning: we are working on new ways to bring Karey closer to your team and pet owners.',
+      'Gestiona tu clínica desde cualquier navegador, ya sea desde recepción, consulta o administración.': 'Manage your clinic from any browser, from reception, consultation, or administration.',
+      'Vista del día y dashboard': 'Daily view and dashboard',
+      'Karey también estará disponible desde el móvil para facilitar el trabajo diario de veterinarios y otros miembros del equipo.': 'Karey will also be available on mobile to make daily work easier for veterinarians and other team members.',
+      'Acceso desde el móvil': 'Mobile access',
+      'Información importante siempre a mano': 'Important information always at hand',
+      'Pensada para el trabajo diario de tu equipo': 'Designed for your team’s daily work',
+      'Un espacio pensado para acercar aún más a los dueños de mascotas con tu clínica.': 'A space designed to bring pet owners even closer to your clinic.',
+      'Información de sus mascotas': 'Their pets’ information',
+      'Seguimiento de su cuidado': 'Care follow-up',
+      'Una forma más sencilla de mantenerse conectado con la clínica': 'An easier way to stay connected with the clinic',
+      'Empieza con Karey por RD$2,500 al mes': 'Start with Karey for RD$2,500 per month',
+      'Durante nuestra etapa de lanzamiento tendrás acceso a las herramientas disponibles de Karey Vet para organizar y gestionar tu clínica desde un solo lugar.': 'During our launch stage, you will have access to Karey Vet tools to organize and manage your clinic from one place.',
+      'Accede a las herramientas disponibles de Karey Vet para organizar y gestionar tu clínica desde un solo lugar.': 'Access the available Karey Vet tools to organize and manage your clinic from one place.',
+      'Pacientes del día': 'Patients for the day',
+      'Herramientas para organizar el trabajo diario': 'Tools to organize daily work',
+      'PARA CLÍNICAS CON OTRAS NECESIDADES': 'FOR CLINICS WITH OTHER NEEDS',
+      '¿Tu clínica necesita algo diferente?': 'Does your clinic need something different?',
+      'Cada veterinaria trabaja de una manera distinta. Si tienes varias sucursales, un equipo más grande o alguna necesidad particular, cuéntanos cómo funciona tu clínica y conversemos.': 'Every veterinary clinic works differently. If you have multiple locations, a larger team, or a specific need, tell us how your clinic works and let’s talk.',
+      'Otras necesidades de tu clínica': 'Other clinic needs',
+      '¿Tengo que instalar Karey en cada computadora?': 'Do I need to install Karey on every computer?',
+      'No. Karey Vet funciona desde el navegador, por lo que puedes acceder desde diferentes computadoras sin tener que instalar programas en cada una.': 'No. Karey Vet works from the browser, so you can access it from different computers without installing programs on each one.',
+      '¿Puedo darle acceso a varios empleados?': 'Can I give several employees access?',
+      'Sí. Puedes añadir miembros de tu equipo y decidir qué puede ver y hacer cada persona mediante roles y permisos.': 'Yes. You can add team members and decide what each person can see and do through roles and permissions.',
+      '¿Qué pasa si llega un paciente sin cita?': 'What happens if a patient arrives without an appointment?',
+      'Puedes registrarlo y añadirlo directamente al día para que tu equipo pueda seguir su atención igual que con los pacientes que tenían una cita programada.': 'You can register the patient and add it directly to the day so your team can care for it like a scheduled patient.',
+      '¿Puedo guardar el historial y las vacunas de cada mascota?': 'Can I save each pet’s history and vaccines?',
+      'Sí. Cada mascota puede tener sus visitas, historial clínico, vacunas, notas y documentos organizados dentro de su perfil.': 'Yes. Each pet can have visits, clinical history, vaccines, notes, and documents organized in its profile.',
+      'Sí. Puedes crear facturas con los servicios y productos utilizados, aplicar descuentos e impuestos, registrar pagos y generar la factura para impresión o PDF.': 'Yes. You can create invoices with services and products used, apply discounts and taxes, record payments, and generate the invoice for print or PDF.',
+      '¿Puedo controlar mi inventario?': 'Can I control my inventory?',
+      'Sí. Puedes registrar tus productos, controlar las existencias y sus movimientos y definir cantidades mínimas para saber cuándo necesitas reponer algo.': 'Yes. You can record products, track stock and movements, and set minimum quantities to know when to restock.',
+      'Karey mantiene organizadas las citas y próximas vacunas para ayudarte a saber qué pacientes necesitan seguimiento y reducir el trabajo manual.': 'Karey keeps appointments and upcoming vaccines organized so you know which patients need follow-up and reduce manual work.',
+      '¿Las aplicaciones para el equipo y los clientes ya están disponibles?': 'Are the team and client apps available yet?',
+      'Todavía no. Actualmente puedes utilizar Karey Vet Web. Las aplicaciones móviles para el equipo y los clientes están en desarrollo.': 'Not yet. You can currently use Karey Vet Web. Mobile apps for the team and clients are in development.',
+      '¿Puedo ver Karey antes de contratarlo?': 'Can I see Karey before signing up?',
+      '¡Claro! Puedes solicitar una demostración para conocer el sistema, ver cómo funciona con situaciones reales de una veterinaria y hacernos todas las preguntas que tengas.': 'Of course! You can request a demo to learn about the system, see how it works in real veterinary situations, and ask us any questions.',
+      'Conoce Karey funcionando con una veterinaria real': 'See Karey working in a real veterinary clinic',
+      'Solicita una demostración y mira cómo puedes gestionar citas, pacientes, consultas, cobros e inventario desde un mismo lugar.': 'Request a demo and see how you can manage appointments, patients, consultations, payments, and inventory in one place.',
+      'Conoce el sistema': 'Learn about the system',
+      'Te mostraremos las principales herramientas de Karey y cómo se utilizan durante un día normal en una veterinaria.': 'We will show you Karey’s main tools and how they are used during a normal day at a veterinary clinic.',
+      'Mira cómo puede ayudar a tu equipo': 'See how it can help your team',
+      'Desde recepción hasta caja, podrás ver cómo cada miembro puede utilizar Karey en su trabajo diario.': 'From reception to checkout, see how each team member can use Karey in daily work.',
+      'Cuéntanos cómo trabaja tu clínica': 'Tell us how your clinic works',
+      'Queremos conocer cómo manejas actualmente tu veterinaria y qué necesitas para hacer tu trabajo más sencillo.': 'We want to learn how you currently run your clinic and what you need to make work easier.',
+      'Ver precios': 'View pricing',
+    };
+
+    const translatableTextNodes = [];
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        const parent = node.parentElement;
+        if (!parent || parent.closest('script, style')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+
+        const normalized = normalizeText(node.textContent);
+        if (!normalized) {
+          return NodeFilter.FILTER_REJECT;
+        }
+
+        return Object.prototype.hasOwnProperty.call(textTranslationsEn, normalized)
+          ? NodeFilter.FILTER_ACCEPT
+          : NodeFilter.FILTER_SKIP;
+      },
+    });
+
+    let currentNode;
+    while ((currentNode = walker.nextNode())) {
+      const normalized = normalizeText(currentNode.textContent);
+      translatableTextNodes.push({
+        node: currentNode,
+        es: currentNode.textContent,
+        en: preserveWhitespace(currentNode.textContent, textTranslationsEn[normalized]),
+      });
+    }
+
+    let currentLanguage = localStorage.getItem(storageKeys.language) || 'es';
+    let currentTheme = localStorage.getItem(storageKeys.theme) || 'light';
+
+    function setMobileMenuState(isOpen) {
+      mobileMenu.classList.toggle('translate-y-full', !isOpen);
+      mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+      mobileMenuBtn.setAttribute('aria-label', isOpen ? uiCopy[currentLanguage].closeMenu : uiCopy[currentLanguage].openMenu);
+    }
+
+    function applyTheme(theme) {
+      currentTheme = theme;
+      document.body.setAttribute('data-theme', theme);
+      if (metaThemeColor) {
+        metaThemeColor.setAttribute('content', theme === 'dark' ? '#07111E' : '#2D3A66');
+      }
+
+      themeButtons.forEach((button) => {
+        button.classList.toggle('active', button.dataset.setTheme === theme);
+      });
+
+      localStorage.setItem(storageKeys.theme, theme);
+    }
+
+    function applyLanguage(language) {
+      currentLanguage = language;
+      document.documentElement.lang = language;
+
+      translatableTextNodes.forEach((entry) => {
+        entry.node.textContent = language === 'en' ? entry.en : entry.es;
+      });
+
+      Object.values(specialHtml).forEach((entry) => {
+        entry.element.innerHTML = entry[language];
+      });
+
+      const copy = uiCopy[language];
+      document.title = copy.title;
+      if (metaDescription) {
+        metaDescription.setAttribute('content', copy.description);
+      }
+      if (ogTitle) {
+        ogTitle.setAttribute('content', copy.ogTitle);
+      }
+      if (ogDescription) {
+        ogDescription.setAttribute('content', copy.ogDescription);
+      }
+      if (homeLink) {
+        homeLink.setAttribute('aria-label', copy.homeLabel);
+      }
+
+      interfaceControlGroups.forEach((group) => {
+        group.setAttribute('aria-label', copy.interfaceControls);
+      });
+
+      languageGroups.forEach((group) => {
+        group.setAttribute('aria-label', copy.languageGroup);
+      });
+
+      themeGroups.forEach((group) => {
+        group.setAttribute('aria-label', copy.themeGroup);
+      });
+
+      themeButtons.forEach((button) => {
+        button.setAttribute('aria-label', button.dataset.setTheme === 'light' ? copy.lightTheme : copy.darkTheme);
+      });
+
+      const isMenuOpen = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-label', isMenuOpen ? copy.closeMenu : copy.openMenu);
+
+      languageButtons.forEach((button) => {
+        button.classList.toggle('active', button.dataset.setLang === language);
+      });
+
+      localStorage.setItem(storageKeys.language, language);
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.contains('translate-y-full');
+      setMobileMenuState(isOpen);
+    });
+
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        setMobileMenuState(false);
+      });
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        setMobileMenuState(false);
+      }
+    });
+
+    languageButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        applyLanguage(button.dataset.setLang);
+      });
+    });
+
+    themeButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        applyTheme(button.dataset.setTheme);
+      });
+    });
+
+    const walkthrough = document.querySelector('[data-product-walkthrough]');
+    if (walkthrough) {
+      const steps = [...walkthrough.querySelectorAll('.walkthrough-step')];
+      const screens = [...walkthrough.querySelectorAll('.product-screen')];
+      const setWalkthroughModule = (moduleId) => {
+        steps.forEach((step) => {
+          const isActive = step.dataset.module === moduleId;
+          step.classList.toggle('is-active', isActive);
+          step.querySelector('.walkthrough-nav-item')?.setAttribute('aria-current', String(isActive));
+        });
+        screens.forEach((screen) => screen.classList.toggle('is-active', screen.dataset.screen === moduleId));
+      };
+
+      steps.forEach((step) => {
+        step.querySelector('.walkthrough-nav-item')?.addEventListener('click', () => {
+          step.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+        });
+      });
+
+      const walkthroughObserver = new IntersectionObserver((entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (visible) setWalkthroughModule(visible.target.dataset.module);
+      }, { threshold: [0.25, 0.5, 0.75], rootMargin: '-18% 0px -42% 0px' });
+
+      steps.forEach((step) => walkthroughObserver.observe(step));
+      setWalkthroughModule('today');
+    }
+
+//     document.addEventListener('DOMContentLoaded', () => {
+//   const switchModule = (moduleTarget) => {
+//     // 1. Cambiar la pantalla activa
+//     document.querySelectorAll('.product-screen').forEach(screen => {
+//       screen.classList.toggle('is-active', screen.dataset.screen === moduleTarget);
+//     });
+
+//     // 2. Actualizar pasos en Desktop
+//     document.querySelectorAll('.walkthrough-step').forEach(step => {
+//       step.classList.toggle('is-active', step.dataset.module === moduleTarget);
+//     });
+
+//     // 3. Actualizar pestañas en Móvil
+//     document.querySelectorAll('[data-mobile-tab]').forEach(tab => {
+//       tab.classList.toggle('active', tab.dataset.mobileTab === moduleTarget);
+//     });
+//   };
+
+//   // Eventos para móvil
+//   document.querySelectorAll('[data-mobile-tab]').forEach(tab => {
+//     tab.addEventListener('click', (e) => {
+//       const target = e.currentTarget.dataset.mobileTab;
+//       switchModule(target);
+//     });
+//   });
+
+//   // Eventos para desktop
+//   document.querySelectorAll('[data-module-target]').forEach(button => {
+//     button.addEventListener('click', (e) => {
+//       const target = e.currentTarget.dataset.moduleTarget;
+//       switchModule(target);
+//     });
+//   });
+// });
+
+    applyLanguage(currentLanguage);
+    applyTheme(currentTheme);
+    setMobileMenuState(false);
+
+    (function() {
+      const style = document.createElement('style');
+      style.textContent = `
+        .animate-on-scroll { animation-play-state: paused !important; }
+        .animate-on-scroll.animate { animation-play-state: running !important; }
+      `;
+      document.head.appendChild(style);
+
+      const once = true;
+      if (!window.__inViewIO) {
+        window.__inViewIO = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('animate');
+              if (once) window.__inViewIO.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -10% 0px' });
+      }
+
+      window.initInViewAnimations = function(selector = '.animate-on-scroll') {
+        document.querySelectorAll(selector).forEach((el) => {
+          window.__inViewIO.observe(el);
+        });
+      };
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', () => initInViewAnimations());
+      } else {
+        initInViewAnimations();
+      }
+
+      requestAnimationFrame(() => {
+        document.querySelectorAll('.animate-on-scroll').forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight * 0.9 && rect.bottom > 0) {
+            el.classList.add('animate');
+            if (once) window.__inViewIO.unobserve(el);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

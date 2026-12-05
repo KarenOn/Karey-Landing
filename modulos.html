@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulos | Karey Vet</title>
+  <meta name="description" content="Todo lo que incluye Karey Vet: un núcleo para atender, registrar y cobrar desde el primer día, y módulos que enciendes cuando tu clínica los necesita.">
+  <meta name="theme-color" content="#2D3A66">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_DO">
+  <meta property="og:title" content="Módulos | Karey Vet">
+  <meta property="og:description" content="Todo lo que incluye Karey Vet: un núcleo para atender, registrar y cobrar desde el primer día, y módulos que enciendes cuando tu clínica los necesita.">
+  <meta property="og:image" content="assets/images/Diseno_sin_titulo_1_-removebg-preview.png">
+  <link rel="icon" type="image/png" href="assets/images/Diseno_sin_titulo_1_-removebg-preview.png">
+  <link rel="manifest" href="public/manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/landing-v2.css">
+  <script>document.documentElement.dataset.page = 'modulos';</script>
+</head>
+<body data-theme="light">
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="logo" aria-label="Ir al inicio de Karey Vet">
+          <img src="assets/images/Diseno_sin_titulo_1_-removebg-preview.png" alt="">
+          <span>Karey Vet</span>
+        </a>
+        <nav class="tabs" aria-label="Secciones del sitio">
+          <span class="tab-indicator" aria-hidden="true"></span>
+          <a class="tab" href="index.html">Inicio</a>
+          <a class="tab is-active" href="modulos.html" aria-current="page"><i data-lucide="layout-grid" class="icon"></i>Módulos</a>
+        </nav>
+      </div>
+      <nav class="nav-links" aria-label="En esta página" data-spy-links>
+        <a href="#dia">El día</a>
+        <a href="#nucleo">Núcleo</a>
+        <a href="#crece">Crece</a>
+        <a href="#confianza">Confianza</a>
+        <a href="#en-camino">En camino</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="switch" role="group" aria-label="Idioma">
+          <button type="button" class="active" data-set-lang="es">ES</button>
+          <button type="button" data-set-lang="en">EN</button>
+        </div>
+        <button type="button" class="theme-btn" data-toggle-theme aria-label="Cambiar tema">
+          <i data-lucide="moon" class="icon moon"></i><i data-lucide="sun" class="icon sun"></i>
+        </button>
+        <a href="#contacto" class="nav-cta" data-demo-cta target="_blank" rel="noopener noreferrer">Solicitar demo <i data-lucide="arrow-up-right" class="icon"></i></a>
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><i data-lucide="menu" class="icon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="tabs" aria-label="Secciones del sitio">
+      <span class="tab-indicator" aria-hidden="true"></span>
+      <a class="tab" href="index.html">Inicio</a>
+      <a class="tab is-active" href="modulos.html">Módulos</a>
+    </nav>
+    <a href="#dia">El día</a>
+    <a href="#nucleo">Núcleo</a>
+    <a href="#crece">Crece</a>
+    <a href="#confianza">Confianza</a>
+    <a href="#en-camino">En camino</a>
+    <a href="#contacto" class="btn btn-grad" data-demo-cta target="_blank" rel="noopener noreferrer">Solicitar demo</a>
+    <div class="mobile-controls">
+      <div class="switch" role="group" aria-label="Idioma">
+        <button type="button" class="active" data-set-lang="es">ES</button>
+        <button type="button" data-set-lang="en">EN</button>
+      </div>
+      <button type="button" class="theme-btn" data-toggle-theme aria-label="Cambiar tema">
+        <i data-lucide="moon" class="icon moon"></i><i data-lucide="sun" class="icon sun"></i>
+      </button>
+    </div>
+  </div>
+
+  <main>
+    <!-- ENCABEZADO -->
+    <section class="mod-header">
+      <div class="mod-header-left">
+        <div class="breadcrumb" data-reveal="up"><a href="index.html">Inicio</a><i data-lucide="chevron-right" class="icon"></i><b>Módulos</b></div>
+        <h1 class="display">
+          <span class="mask-line is-in-on-load" style="--d:.15s"><span>Todo lo que</span></span>
+          <span class="mask-line accent is-in-on-load" style="--d:.25s"><span>incluye Karey Vet</span></span>
+        </h1>
+        <p class="lead" data-reveal="up" style="--d:.4s">Un núcleo para atender, registrar y cobrar desde el primer día, y módulos que enciendes cuando tu clínica los necesita. En español y pensado para República Dominicana.</p>
+        <div class="for-chips" data-reveal="up" style="--d:.5s"><span>Clínicas pequeñas y medianas</span><span>Hospitales con internamiento</span><span>Clínicas con peluquería o tienda</span></div>
+      </div>
+      <nav class="mod-index" aria-label="Contenido de la página">
+        <img class="hero-turtle" src="assets/images/Diseno_sin_titulo_1_-removebg-preview.png" alt="">
+        <a class="index-row" href="#dia" style="--d:.7s"><b>01</b><div><strong>El día en la clínica</strong><small>Hoy, agenda, expediente y cobro</small></div><i data-lucide="arrow-down-right" class="icon"></i></a>
+        <a class="index-row" href="#nucleo" style="--d:.78s"><b>02</b><div><strong>El núcleo</strong><small>10 módulos incluidos en todos los planes</small></div><i data-lucide="arrow-down-right" class="icon"></i></a>
+        <a class="index-row" href="#crece" style="--d:.86s"><b>03</b><div><strong>Crece con tu clínica</strong><small>23 módulos que enciendes por clínica o plan</small></div><i data-lucide="arrow-down-right" class="icon"></i></a>
+        <a class="index-row" href="#confianza" style="--d:.94s"><b>04</b><div><strong>Confianza</strong><small>Seguridad, bitácora y trabajo sin internet</small></div><i data-lucide="arrow-down-right" class="icon"></i></a>
+        <a class="index-row" href="#en-camino" style="--d:1.02s"><b>05</b><div><strong>En camino</strong><small>Lo que estamos construyendo</small></div><i data-lucide="arrow-down-right" class="icon"></i></a>
+      </nav>
+    </section>
+
+    <!-- 01 EL DÍA -->
+    <div id="dia" class="day-intro">
+      <div>
+        <span class="kicker" data-reveal="up">01 · El día en la clínica</span>
+        <h2 class="display h2" data-reveal="up" style="--d:.08s">Lo que usas de la mañana al cierre</h2>
+      </div>
+      <p class="lead" data-reveal="up" style="--d:.16s">Con estos cuatro módulos una clínica atiende, registra y cobra desde el primer día.</p>
+    </div>
+
+    <section class="day">
+      <div class="day-copy" data-reveal="left">
+        <div class="day-tag"><span class="ib"><i data-lucide="sun" class="icon"></i></span>Hoy<small>01 / 04</small></div>
+        <h3 class="display">El centro del día</h3>
+        <p class="lead">Abre Karey y ve en una sola pantalla cómo va la clínica, sin preguntar en recepción.</p>
+        <ul class="checks">
+          <li><i data-lucide="check" class="icon"></i>Quién llegó, quién espera y en qué orden</li>
+          <li><i data-lucide="check" class="icon"></i>Quién está en consulta</li>
+          <li><i data-lucide="check" class="icon"></i>Emergencias siempre al frente</li>
+          <li><i data-lucide="check" class="icon"></i>Quién está listo para cobrar</li>
+        </ul>
+      </div>
+      <div class="day-visual" data-reveal="right" style="--d:.1s">
+        <div class="browser" data-scroll-parallax><div class="browser-bar"><i></i><i></i><i></i><small>Karey Vet · Hoy</small></div><img src="assets/images/v2/today.webp" alt="Pantalla Hoy"></div>
+      </div>
+    </section>
+
+    <section class="day flip">
+      <div class="day-visual" data-reveal="left" style="--d:.1s">
+        <div class="browser" data-scroll-parallax><div class="browser-bar"><i></i><i></i><i></i><small>Karey Vet · Agenda y citas</small></div><img src="assets/images/v2/agenda.webp" alt="Pantalla Agenda"></div>
+      </div>
+      <div class="day-copy" data-reveal="right">
+        <div class="day-tag"><span class="ib"><i data-lucide="calendar-days" class="icon"></i></span>Agenda y citas<small>02 / 04</small></div>
+        <h3 class="display">Cada cita en su lugar</h3>
+        <p class="lead">Organiza la semana por veterinario y deja que el tutor confirme desde un enlace.</p>
+        <ul class="checks">
+          <li><i data-lucide="check" class="icon"></i>Calendario por veterinario</li>
+          <li><i data-lucide="check" class="icon"></i>Citas repetidas y lista de espera</li>
+          <li><i data-lucide="check" class="icon"></i>Confirmación por enlace</li>
+          <li><i data-lucide="check" class="icon"></i>Llegadas, pacientes sin cita y aviso de «la cita de ahora»</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="day">
+      <div class="day-copy" data-reveal="left">
+        <div class="day-tag"><span class="ib"><i data-lucide="paw-print" class="icon"></i></span>Pacientes y expediente<small>03 / 04</small></div>
+        <h3 class="display">La historia completa de cada mascota</h3>
+        <p class="lead">Todo lo clínico en una ficha: lo que pasó, lo que toca y lo que se firmó.</p>
+        <ul class="checks">
+          <li><i data-lucide="check" class="icon"></i>Historial de visitas y signos</li>
+          <li><i data-lucide="check" class="icon"></i>Vacunas con protocolo y desparasitaciones</li>
+          <li><i data-lucide="check" class="icon"></i>Recetas, documentos y consentimientos firmados</li>
+          <li><i data-lucide="check" class="icon"></i>Informe de visita en PDF</li>
+        </ul>
+      </div>
+      <div class="day-visual" data-reveal="right" style="--d:.1s">
+        <div class="browser" data-scroll-parallax><div class="browser-bar"><i></i><i></i><i></i><small>Karey Vet · Pacientes y expediente</small></div><img src="assets/images/v2/expediente.webp" alt="Pantalla Expediente"></div>
+      </div>
+    </section>
+
+    <section class="day flip">
+      <div class="day-visual" data-reveal="left" style="--d:.1s">
+        <div class="browser" data-scroll-parallax><div class="browser-bar"><i></i><i></i><i></i><small>Karey Vet · Facturación y cobros</small></div><img src="assets/images/v2/facturacion.webp" alt="Pantalla Facturación"></div>
+      </div>
+      <div class="day-copy" data-reveal="right">
+        <div class="day-tag"><span class="ib"><i data-lucide="receipt-text" class="icon"></i></span>Facturación y cobros<small>04 / 04</small></div>
+        <h3 class="display">De la consulta a la factura, con ITBIS</h3>
+        <p class="lead">Cobra lo que se usó en la consulta y deja todo listo para tu contador.</p>
+        <ul class="checks">
+          <li><i data-lucide="check" class="icon"></i>Catálogo de servicios y productos</li>
+          <li><i data-lucide="check" class="icon"></i>Facturas con ITBIS y pagos parciales</li>
+          <li><i data-lucide="check" class="icon"></i>Anulaciones con motivo, nunca borrados</li>
+          <li><i data-lucide="check" class="icon"></i>Recibos y exportación para el contador</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02 NÚCLEO -->
+    <section class="section core" id="nucleo">
+      <div class="sticky-col">
+        <span class="kicker" data-reveal="up">02 · El núcleo</span>
+        <h2 class="display h2" data-reveal="up" style="--d:.08s">Incluido en todos los planes</h2>
+        <p class="lead" data-reveal="up" style="--d:.16s">Además de los cuatro del día, el núcleo trae lo que necesitas para administrar la clínica y a tu equipo.</p>
+        <div class="core-preview" data-reveal="up" style="--d:.24s"><img src="assets/images/v2/indicadores.webp" alt="Reportes de Karey Vet"></div>
+      </div>
+      <div class="cell-grid">
+        <div class="cell" data-reveal="up"><div class="cell-head"><span class="ibox"><i data-lucide="users" class="icon"></i></span><h3>Clientes</h3></div><p>Datos del tutor, sus mascotas, historial de pagos y saldo a favor.</p></div>
+        <div class="cell" data-reveal="up" style="--d:.08s"><div class="cell-head"><span class="ibox"><i data-lucide="vault" class="icon"></i></span><h3>Caja</h3></div><p>Apertura y cierre con arqueo, movimientos y control de efectivo.</p></div>
+        <div class="cell" data-reveal="up"><div class="cell-head"><span class="ibox"><i data-lucide="shield-check" class="icon"></i></span><h3>Equipo, roles y permisos</h3></div><p>Invita al personal y decide qué puede ver y hacer cada rol.</p></div>
+        <div class="cell" data-reveal="up" style="--d:.08s"><div class="cell-head"><span class="ibox"><i data-lucide="chart-column" class="icon"></i></span><h3>Reportes</h3></div><p>Más de 40 reportes de agenda, clínica, ventas e inventario, con exportación.</p></div>
+        <div class="cell" data-reveal="up"><div class="cell-head"><span class="ibox"><i data-lucide="building-2" class="icon"></i></span><h3>Mi clínica</h3></div><p>Datos, logo, horarios, plantillas de documentos y ajustes de cada área.</p></div>
+        <div class="cell" data-reveal="up" style="--d:.08s"><div class="cell-head"><span class="ibox"><i data-lucide="credit-card" class="icon"></i></span><h3>Mi suscripción</h3></div><p>Plan, próximo cobro, pagos, módulos en uso y avisos de Karey Vet.</p></div>
+      </div>
+    </section>
+
+    <!-- 03 CRECE -->
+    <section class="grow" id="crece">
+      <div class="dark-panel on-dark">
+        <div class="dark-panel-inner">
+          <div>
+            <span class="kicker" data-reveal="up">03 · Crece con tu clínica</span>
+            <h2 class="display h2" data-reveal="up" style="--d:.08s">Enciende solo lo que usas</h2>
+            <p class="lead" data-reveal="up" style="--d:.16s">Cada clínica activa los módulos que necesita, por clínica o por plan. Así el sistema crece contigo sin llenarse de pantallas vacías.</p>
+          </div>
+          <nav class="group-tabs" data-group-tabs aria-label="Grupos de módulos">
+            <a class="group-tab is-active" href="#g-clinica"><i data-lucide="stethoscope" class="icon"></i><span>Operación clínica</span><b>9</b></a>
+            <a class="group-tab" href="#g-negocio"><i data-lucide="briefcase-business" class="icon"></i><span>Negocio</span><b>11</b></a>
+            <a class="group-tab" href="#g-clientes"><i data-lucide="message-circle" class="icon"></i><span>Clientes y comunicación</span><b>3</b></a>
+          </nav>
+        </div>
+      </div>
+      <div class="grow-groups">
+        <div id="g-clinica" data-group>
+          <div class="grow-head"><h3>Operación clínica</h3><span>9 módulos</span></div>
+          <div class="featured" data-reveal="up">
+            <div>
+              <div class="featured-head"><span class="ibox solid"><i data-lucide="bed-double" class="icon"></i></span><h4>Hospitalización</h4><span class="pill">Destacado</span></div>
+              <p>Internados por jaula, hoja de tratamiento por hora, signos y evolución, cargos y depósitos, estado de cuenta para el tutor y alta con recetas.</p>
+            </div>
+            <div class="featured-shot browser"><div class="browser-bar"><i></i><i></i><i></i><small>Karey Vet · Hospitalización</small></div><img src="assets/images/v2/hospitalizacion.webp" alt="Pantalla Hospitalización"></div>
+          </div>
+          <div class="mod-grid">
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="siren" class="icon"></i><h4>Emergencias y guardia</h4></div><p>Llegadas de emergencia con prioridad y tiempo de espera, guardias, entrega de turno y avisos nocturnos de internados.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="scissors" class="icon"></i><h4>Cirugía y anestesia</h4></div><p>Evaluación previa, lista de seguridad, hoja de anestesia, informe y alta con recetas y próximo control.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="flask-conical" class="icon"></i><h4>Laboratorio</h4></div><p>Órdenes internas y externas, envío por WhatsApp o correo, resultados con interpretación y aviso al tutor.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="phone-call" class="icon"></i><h4>Seguimientos</h4></div><p>Llamadas y tareas de control después de la consulta, y lista para recontactar pacientes.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="mic" class="icon"></i><h4>Dictado y lectura con IA</h4></div><p>El veterinario dicta y la IA ordena la nota; lee resultados y carnets en PDF o foto. Siempre lo confirma una persona.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="git-fork" class="icon"></i><h4>Reproducción y familias</h4></div><p>Padres, celos, cruces, gestaciones y camadas, árbol familiar y aviso de parentesco antes de un cruce.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="sparkles" class="icon"></i><h4>Peluquería</h4></div><p>Fichas con preferencias, fotos antes y después, y tiempos según el tamaño.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="qr-code" class="icon"></i><h4>Carnet de vacunas con QR</h4></div><p>El tutor abre el carnet de su mascota desde un código QR.</p></div>
+          </div>
+        </div>
+        <div id="g-negocio" data-group>
+          <div class="grow-head"><h3>Negocio</h3><span>11 módulos</span></div>
+          <div class="mod-grid">
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="scan-barcode" class="icon"></i><h4>Venta rápida</h4></div><p>Mostrador con lector de código y cobro en el momento.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="vault" class="icon"></i><h4>Caja Premium</h4></div><p>Varias cajas, arqueos por turno y reportes de caja.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="package" class="icon"></i><h4>Inventario y compras</h4></div><p>Existencias, lotes y vencimientos, traslados, conteos, órdenes de compra, recepción y proveedores.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="file-minus" class="icon"></i><h4>Cuentas por pagar</h4></div><p>Facturas de proveedores, pagos y notas de crédito.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="file-check" class="icon"></i><h4>Presupuestos</h4></div><p>Presupuestos que el tutor acepta desde un enlace, también para quien aún no es cliente.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="gift" class="icon"></i><h4>Paquetes</h4></div><p>Planes prepagados, como las vacunas del cachorro, y su uso.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="star" class="icon"></i><h4>Puntos</h4></div><p>Programa de fidelización con premios y tarjeta digital.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="percent" class="icon"></i><h4>Comisiones</h4></div><p>Reglas, cálculo y liquidación al equipo.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="tag" class="icon"></i><h4>Ofertas</h4></div><p>Descuentos por tiempo que la app avisa para ofrecerlos y aplicarlos al cobrar.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="shield-plus" class="icon"></i><h4>Seguros de mascotas</h4></div><p>Póliza en la ficha, documentos para el reembolso y seguimiento de reclamaciones.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="chart-line" class="icon"></i><h4>Reportes avanzados</h4></div><p>Producción del equipo, margen e indicadores clínicos y de negocio.</p></div>
+          </div>
+        </div>
+        <div id="g-clientes" data-group>
+          <div class="grow-head"><h3>Clientes y comunicación</h3><span>3 módulos</span></div>
+          <div class="mod-grid">
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="bell-ring" class="icon"></i><h4>Recordatorios</h4></div><p>Avisos de citas y vacunas por correo con confirmación por enlace, y por WhatsApp con un toque desde la app.</p></div>
+            <div class="mod" data-reveal="up" style="--d:.06s"><div class="mod-head"><i data-lucide="globe" class="icon"></i><h4>Reserva en línea</h4></div><p>Página pública para que tus clientes pidan cita.</p></div>
+            <div class="mod" data-reveal="up"><div class="mod-head"><i data-lucide="bot" class="icon"></i><h4>Asistente de ayuda con IA</h4></div><p>Responde dudas de uso con la guía de Karey Vet.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 CONFIANZA -->
+    <section class="section trust on-dark" id="confianza">
+      <div class="trust-top">
+        <div>
+          <span class="kicker" data-reveal="up">04 · En toda la app</span>
+          <h2 class="display h2" data-reveal="up" style="--d:.08s">La confianza viene incluida</h2>
+          <p class="lead" data-reveal="up" style="--d:.16s">No son módulos aparte: acompañan todo el sistema, en todos los planes.</p>
+        </div>
+        <div class="offline" data-reveal="scale" style="--d:.2s">
+          <div class="offline-head"><span class="wifi"><i data-lucide="wifi-off" class="icon w-off"></i><i data-lucide="refresh-cw" class="icon w-ok"></i></span><h3>Trabaja aunque se caiga el internet</h3></div>
+          <p>Consulta lo del día y registra llegadas, notas y tareas de internados. Al volver la red, todo se envía solo y sin duplicados.</p>
+        </div>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-item" data-reveal="up"><h3><i data-lucide="lock-keyhole" class="icon"></i>Seguridad de acceso</h3><p>Verificación en dos pasos, entrada con Google, cierre de sesiones a distancia y aviso de equipo nuevo.</p></div>
+        <div class="trust-item" data-reveal="up" style="--d:.06s"><h3><i data-lucide="scroll-text" class="icon"></i>Bitácora</h3><p>Quién hizo qué y cuándo. Lo clínico y lo cobrado no se borra: se anula con motivo.</p></div>
+        <div class="trust-item" data-reveal="up" style="--d:.12s"><h3><i data-lucide="user-check" class="icon"></i>Permisos por rol</h3><p>Cada persona ve solo lo que le corresponde.</p></div>
+        <div class="trust-item" data-reveal="up"><h3><i data-lucide="search" class="icon"></i>Buscador global</h3><p>Clientes, pacientes, facturas, productos y páginas desde Ctrl + K.</p></div>
+        <div class="trust-item" data-reveal="up" style="--d:.06s"><h3><i data-lucide="bell" class="icon"></i>Notificaciones</h3><p>En la campana y en el celular: citas asignadas, stock bajo, emergencias en la guardia.</p></div>
+        <div class="trust-item" data-reveal="up" style="--d:.12s"><h3><i data-lucide="link" class="icon"></i>Enlaces para el tutor</h3><p>Informe de visita, estado de cuenta, presupuesto, carnet y puntos, con enlaces que vencen.</p></div>
+        <div class="trust-item" data-reveal="up"><h3><i data-lucide="bot-message-square" class="icon"></i>Asistente «Karey»</h3><p>Preguntas de uso, ayuda de cada pantalla, soporte y seguimiento de tus solicitudes.</p></div>
+        <div class="trust-item" data-reveal="up" style="--d:.06s"><h3><i data-lucide="life-buoy" class="icon"></i>Centro de ayuda</h3><p>Más de 110 guías cortas por tarea y por rol, y un recorrido de bienvenida.</p></div>
+        <div class="trust-item" data-reveal="up" style="--d:.12s"><h3><i data-lucide="scale" class="icon"></i>Datos con reglas claras</h3><p>Datos mínimos, plazos de borrado conocidos y avisos al personal (Ley 172-13).</p></div>
+      </div>
+    </section>
+
+    <!-- 05 EN CAMINO -->
+    <section class="section roadmap-wrap" id="en-camino">
+      <div class="sticky-col">
+        <span class="kicker" data-reveal="up">05 · En camino</span>
+        <h2 class="display h2" data-reveal="up" style="--d:.08s">Lo que estamos construyendo</h2>
+        <p class="lead" data-reveal="up" style="--d:.16s">Karey sigue creciendo junto a las veterinarias. Esto viene en camino.</p>
+      </div>
+      <div>
+        <div class="road" data-reveal="up"><div><strong>Lectura de resultados de laboratorio con IA</strong><span>La IA lee el resultado y una persona lo confirma.</span></div><span class="status hot"><i></i>Casi listo</span></div>
+        <div class="road" data-reveal="up" style="--d:.06s"><div><strong>WhatsApp Business</strong><span>Recordatorios automáticos, confirmar o cancelar la cita y bandeja compartida.</span></div><span class="status"><i></i>En camino</span></div>
+        <div class="road" data-reveal="up" style="--d:.12s"><div><strong>Seguimiento de lesiones</strong><span>Fotos, medidas y comparación entre controles.</span></div><span class="status"><i></i>En construcción</span></div>
+        <div class="road" data-reveal="up" style="--d:.18s"><div><strong>Gastos y resultado del negocio</strong><span>Ingresos, costos, gastos y resultado.</span></div><span class="status"><i></i>En construcción</span></div>
+        <div class="road" data-reveal="up" style="--d:.24s"><div><strong>IA en el asistente</strong><span>Resumen del paciente y cargos olvidados.</span></div><span class="status planned"><i></i>Planificado</span></div>
+        <div class="road" data-reveal="up" style="--d:.3s"><div><strong>Importar datos de otro sistema</strong><span>Trae tu información al empezar.</span></div><span class="status planned"><i></i>Planificado</span></div>
+        <div class="road" data-reveal="up" style="--d:.36s"><div><strong>Odontograma, oftalmología y dermatología</strong><span>Fichas para especialidades.</span></div><span class="status planned"><i></i>Planificado</span></div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-final" id="contacto">
+      <div class="cta-copy">
+        <h2 class="display" data-reveal="up">Conoce Karey funcionando con una veterinaria real</h2>
+        <p data-reveal="up" style="--d:.1s">Solicita una demostración y mira cómo gestionar citas, pacientes, consultas, cobros e inventario desde un mismo lugar.</p>
+        <div class="ctas" data-reveal="up" style="--d:.2s">
+          <a href="#contacto" class="btn btn-white btn-shine" data-demo-cta target="_blank" rel="noopener noreferrer">Solicitar demo <i data-lucide="arrow-right" class="icon"></i></a>
+          <a href="index.html#precios" class="btn btn-outline-light">Ver precios</a>
+        </div>
+      </div>
+      <div class="cta-agenda">
+        <span class="kicker">En la demo</span>
+        <div class="agenda-item" data-reveal="up"><b>01</b><div><strong>Conoce el sistema</strong><span>Las principales herramientas y cómo se usan en un día normal.</span></div></div>
+        <div class="agenda-item" data-reveal="up" style="--d:.12s"><b>02</b><div><strong>Mira cómo ayuda a tu equipo</strong><span>De recepción a caja, cada miembro en su trabajo diario.</span></div></div>
+        <div class="agenda-item" data-reveal="up" style="--d:.24s"><b>03</b><div><strong>Cuéntanos cómo trabaja tu clínica</strong><span>Qué necesitas para hacer tu trabajo más sencillo.</span></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="logo"><img src="assets/images/Diseno_sin_titulo_1_-removebg-preview.png" alt=""><span>Karey Vet</span></a>
+    <nav aria-label="Pie de página">
+      <a href="index.html#producto">Producto</a>
+      <a href="modulos.html">Módulos</a>
+      <a href="index.html#precios">Precios</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <small>© 2026 Karey Vet. Todos los derechos reservados.</small>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/i18n-en.js"></script>
+  <script src="js/landing-v2.js"></script>
+</body>
+</html>
