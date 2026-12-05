@@ -81,6 +81,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .btn-white:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgb(0 0 0 / .2); }
 .btn-ghost { color: var(--heading); padding-inline: 8px; }
 .btn-ghost span { text-decoration: underline; text-underline-offset: 4px; }
+.btn-outline { color: var(--heading); border: 1.5px solid color-mix(in srgb, var(--heading) 35%, transparent); }
+.btn-outline:hover { transform: translateY(-2px); border-color: var(--heading); }
 .btn-outline-light { color: #fff; border: 1.5px solid rgb(255 255 255 / .5); }
 .btn-outline-light:hover { background: rgb(255 255 255 / .1); }
 .btn-shine::after { content: ''; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / .55) 50%, transparent 65%); transform: translateX(-120%); animation: shine 4s ease-in-out infinite 1.5s; }
@@ -375,6 +377,7 @@ body[data-theme="dark"] .nav-cta { background: var(--teal); }
 .qa-a { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s var(--ease); }
 .qa-a > div { overflow: hidden; }
 .qa-a p { margin: 0 0 22px; max-width: 640px; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.qa-a a { color: var(--heading); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .qa.is-open .qa-q { font-weight: 700; }
 .qa.is-open .qa-toggle { background: var(--teal); border-color: var(--teal); color: #fff; transform: rotate(45deg); }
 .qa.is-open .qa-a { grid-template-rows: 1fr; }
@@ -386,6 +389,8 @@ body[data-theme="dark"] .nav-cta { background: var(--teal); }
 .cta-copy .display { font-size: clamp(40px, 4.4vw, 56px); color: #fff; }
 .cta-copy p { margin: 0; max-width: 520px; font-size: 17px; line-height: 1.55; color: #E2E8F0; }
 .cta-copy .ctas { gap: 14px; }
+.cta-copy .demo-note { display: flex; align-items: center; gap: 8px; margin-top: -12px; font-size: 14px; color: #CBD5E1; }
+.cta-copy .demo-note .icon { flex-shrink: 0; width: 16px; height: 16px; }
 .cta-agenda { display: flex; flex-direction: column; justify-content: center; padding: 72px var(--pad-x); background: var(--navy-deep); }
 .cta-agenda .kicker { color: var(--mint); }
 .agenda-item { display: flex; gap: 20px; padding: 22px 0; border-bottom: 1px solid rgb(255 255 255 / .12); }
